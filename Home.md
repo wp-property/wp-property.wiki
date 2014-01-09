@@ -10,3 +10,14 @@ Welcome to the wp-property wiki!
 
 
 wpp::get_instance filter renamed to wpp::locale_instance
+
+
+
+### HTML Attributes
+
+#### Images
+
+  - data-large-image-src
+  - data-attachment-id
+  - data-post-id
+  - data-requires
