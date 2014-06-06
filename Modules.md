@@ -1,3 +1,8 @@
+Guide
+=====
+- Modules should throw Exceptions on invocation to notify admin of issues. 
+- Module should install distributable versions of their dependencies (composer install --no-dev --prefer-dist).
+
 The non-essential and vendor functionality of WP-Property are compartmentalized into "modules".
 Broadly speaking, there are three types of modules - "libraries", "components" and "modules".
 
