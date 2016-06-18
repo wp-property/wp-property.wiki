@@ -2,6 +2,7 @@
 * [[Getting Started]]
 * [[Configuration]]
 * [[Attributes]]
+* [[Shortcote Cheatsheet]]
 
 **Expanding**
 
