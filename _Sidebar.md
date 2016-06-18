@@ -10,3 +10,7 @@
 
 * [[Theme Development]]
 * [[Extension Development]]
+
+###[[API Reference]]
+* [[REST]]
+* [[XML-RPC]]
