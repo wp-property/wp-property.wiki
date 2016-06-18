@@ -85,9 +85,7 @@ If you use ‘property_gallery’ as a template, you can pass new options to int
 | sort_by | attribute string | menu_order | Sets sorting by attribute. |
 | sort_order | ASC/DESC | ASC | Sets sort order. |
 | template | string | PHP template name | Sets layout using template. |
-| sorter_type | buttons
-dropdown
-none | buttons | Sets sorter type. |
+| sorter_type | buttons, dropdown, none | buttons | Sets sorter type. |
 | pagination | on/off | on | Switches on pagination. |
 | pagination_type | string | 'slider' or 'numeric'
 Depends which of them set in Settings/Display tab. | New installation will have enabled 'numeric' pagination by default. |
