@@ -1,3 +1,12 @@
+
+This page is a summary of the shortcodes available in WP-Property. Shortcodes are a WordPress technique which makes it easy to insert advanced content into your website. A shortcode placed in the back-end will display related content on the front-end. For example, with WP-Property installed, simply placing this Property Search shortcode **[property_search]** into your page will draw a Property Search Form on the front-end of the website! It's that easy! WP-Property **Premium Feature shortcodes** can be found on the [WP-Property Premium Features Shortcode Cheatsheet](https://www.usabilitydynamics.com/?tutorials=wp-property-help/wp-property-premium-features-shortcode-cheat-sheet). Developers can [learn more about WordPress shortcodes here](http://codex.wordpress.org/Shortcode_API).
+
+## About Attributes
+
+Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](https://usabilitydynamics.com/tutorials/wp-property-help/wp-property-settings-developer-tab//), you are able to edit default property attributes, plus create any custom attribute you would like.
+
+* * *
+
 Property Overview shortcode is used to display a list of properties.  In it's most basic form, it will return all the published properties on your site:
 
 `[property_overview]`
