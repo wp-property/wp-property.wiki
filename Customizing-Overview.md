@@ -12,4 +12,3 @@ In this tutorial we will focus on `property-overview.php`, but making a mental n
 
 When using the `[property_overview]` shortcode, the format used to display the property listing on the front-end, is defined in the `property-overview`.
 
-tbc
