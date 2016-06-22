@@ -12,4 +12,4 @@ There are some tags which also can be used:
 
 [![](https://storage.googleapis.com/media.usabilitydynamics.com/2015/09/08d9b1c2-importer-matches2.png)](//storage.googleapis.com/media.usabilitydynamics.com/2015/09/08d9b1c2-importer-matches2.png)
 
-[![](https://storage.googleapis.com/media.usabilitydynamics.com/2015/09/b24f67bf-importer-matches.png)](//storage.googleapis.com/media.usabilitydynamics.com/2015/09/b24f67bf-importer-matches.png)</div>
+[![](https://storage.googleapis.com/media.usabilitydynamics.com/2015/09/b24f67bf-importer-matches.png)](//storage.googleapis.com/media.usabilitydynamics.com/2015/09/b24f67bf-importer-matches.png)
