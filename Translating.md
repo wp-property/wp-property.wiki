@@ -2,7 +2,6 @@ All of our plugins are on poeditor.com, so you can easily translate them online,
 
 [Visit poeditor.com project.](https://poeditor.com/join/project?hash=e6080cc6109f49084594177fe32a94fa) or [WP-Property 2.*.*](https://poeditor.com/join/project/R0aH1eYeoH)
 
-
 _The difference between old(WP-Property) and new(WP-Property 2.*.*) projects that old contains all strings from plugin and premium features. As far as for new projects it’s add-ons are separate plugins, so new project on Poeditor.com contain only plugin’s strings.
 
 You will be taken to the project joining screen of poeditor.com. Click on the checkboxes for the languages you need, add your email and name and then click “Join”:
