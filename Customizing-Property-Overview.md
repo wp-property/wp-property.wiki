@@ -1,4 +1,6 @@
-The core version of WP-Property does not include a user interface for customizing which attributes are displayed when the `[property_overview]` shortcode is used. However, a fairly simple templating system is available to let you customize the templates with some basic knowledge of PHP, CSS & WordPress. This tutorial explains how to correctly use a custom template and manipulate the displayed attributes.
+The core version of WP-Property does not include a user interface for customizing which attributes are displayed when the `[property_overview]` shortcode is used. However, a fairly simple templating system is available to let you customize the templates with some basic knowledge of PHP, CSS & WordPress. 
+
+This tutorial explains how to correctly use a custom template and manipulate the displayed attributes.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/03/wp-property-customizing-attributes1.jpg)
 
