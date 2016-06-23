@@ -2,6 +2,7 @@
 
 ###Intro
 * [[Home]]
+* [[Installing]]
 * [[Configuration]]
 * [[Attributes]]
 * [[Shortcote Cheatsheet]]
