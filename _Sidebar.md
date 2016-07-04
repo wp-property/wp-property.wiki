@@ -5,7 +5,7 @@
 * [[Installing]]
 
 ###Get Started
-*[[Settings]]
+* [[Settings]]
 * [[Shortcote Cheatsheet]]
 
 ###FAQ
