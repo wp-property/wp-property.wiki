@@ -9,8 +9,6 @@
 
 ###FAQ
 
-###Add-ons
-
 ###For Developers
 
 ###Expanding
