@@ -8,7 +8,9 @@
 ###Get Started
 * [[Settings]]
 * [[Settings: Main Tab]]
-* [[Settings: Help tab Tab]]
+* [[Settings: The Display Tab]]
+* [[Settings: The Developer Tab]]
+* [[Settings: The Help Tab]]
 
 * [[Property Types (examples)]]
 * [[Shortcote Cheatsheet]]
