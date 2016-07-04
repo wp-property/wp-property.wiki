@@ -3,7 +3,7 @@
 ###Intro
 * [[Home]]
 * [[Installing]]
-* [[Translating]]
+* [[Translating plugins]]
 
 ###Get Started
 * [[Settings]]
