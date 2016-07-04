@@ -6,7 +6,7 @@
 * [[Configuration]]
 * [[Attributes]]
 * [[Shortcote Cheatsheet]]
-* [[FAQ]]
+* [[323762 how to add auto populated field to property search]]
 
 ###Expanding
 * [[Theme Development]]
