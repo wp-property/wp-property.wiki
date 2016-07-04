@@ -9,6 +9,7 @@
 
 ###FAQ
 * [[How to add auto populated field to search?]]
+* [[How to add delete attach images?]]
 
 ###For Developers
 
