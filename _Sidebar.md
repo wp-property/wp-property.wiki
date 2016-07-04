@@ -10,6 +10,7 @@
 ###FAQ
 * [[How to add auto populated field to search?]]
 * [[How to add delete attach images?]]
+* [[Accessing wp property with a non admin user role]]
 
 ###For Developers
 
