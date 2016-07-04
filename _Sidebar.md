@@ -3,8 +3,9 @@
 ###Intro
 * [[Home]]
 * [[Installing]]
-* [[Configuration]]
-* [[Attributes]]
+
+###Get Started
+*[[Settings]]
 * [[Shortcote Cheatsheet]]
 
 ###FAQ
