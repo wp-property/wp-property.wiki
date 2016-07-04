@@ -7,6 +7,9 @@
 
 ###Get Started
 * [[Settings]]
+* [[Settings: Main Tab]]
+* [[Settings: Help tab Tab]]
+
 * [[Property Types (examples)]]
 * [[Shortcote Cheatsheet]]
 
