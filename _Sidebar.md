@@ -7,13 +7,15 @@
 * [[Attributes]]
 * [[Shortcote Cheatsheet]]
 
+###FAQ
+
+###Add-ons
+
+###For Developers
+
 ###Expanding
 * [[Theme Development]]
 * [[Extension Development]]
-
-### FAQ
-
-### Add-ons
 
 ###[[API Reference]]
 * [[REST]]
