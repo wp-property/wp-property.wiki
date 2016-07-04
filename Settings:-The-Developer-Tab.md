@@ -1,11 +1,6 @@
 ## WP-Property Settings: The Developer Tab
 
 This tutorial explains the Developer tab in WP-Property Settings.
-
-[![](https://storage.googleapis.com/media.usabilitydynamics.com/wpp_admin_tools.png)](//storage.googleapis.com/media.usabilitydynamics.com/wpp_admin_tools.png)
-
-### The Developer Tab
-
 The Developer tab is the most important tab of all. You can create custom Attributes and Property types. You can also edit existing property attributes such as Price or Bedrooms. You will find settings that let you select sorting and search options plus specify which attributes will be hidden from view.
 
 Has list of attributes, that can be added, replaced by simple dragging, changed and deleted.
