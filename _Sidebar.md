@@ -8,6 +8,7 @@
 * [[Shortcote Cheatsheet]]
 
 ###FAQ
+* [[How to add auto populated field to search?]]
 
 ###For Developers
 
