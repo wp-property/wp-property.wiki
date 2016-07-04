@@ -6,6 +6,7 @@
 * [[Configuration]]
 * [[Attributes]]
 * [[Shortcote Cheatsheet]]
+* [[FAQ]]
 
 ###Expanding
 * [[Theme Development]]
