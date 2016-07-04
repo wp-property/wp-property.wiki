@@ -3,9 +3,11 @@
 ###Intro
 * [[Home]]
 * [[Installing]]
+* [[Translating]]
 
 ###Get Started
 * [[Settings]]
+* [[Property Types (examples)]]
 * [[Shortcote Cheatsheet]]
 
 ###FAQ
@@ -13,7 +15,13 @@
 * [[How to add delete attach images?]]
 * [[Accessing wp property with a non admin user role]]
 
-###For Developers
+###For Advanced Users/Developers
+* [[Customizing in general]]
+* [[Customizing Property Overview]]
+* [[How to override some functions?]]
+* [[Filters and Actions]]
+* [[Modules]]
+* [[Settings keys]]
 
 ###Expanding
 * [[Theme Development]]
