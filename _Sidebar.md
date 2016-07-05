@@ -21,6 +21,7 @@
 * [[No search results. None found.]]
 * [[No pagination on search results]]
 * [[Slow Backend]]
+* [[Content moved to the left in some themes.]]
 
 ###For Advanced Users/Developers
 * [[Customizing in general]]
