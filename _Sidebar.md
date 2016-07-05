@@ -11,7 +11,7 @@
 * [[Settings: The Developer Tab]]
 * [[Settings: The Help Tab]]
 * [[Property Types (examples)]]
-* [[Shortcote Cheatsheet]]
+* [[Shortcode Cheatsheet]]
 
 ###FAQ
 * [[How to add auto populated field to search?]]
