@@ -19,6 +19,7 @@
 * [[Accessing WP Property with a non admin user role]]
 * [[How to add auto-populated field to property search?]]
 * [[No search results. None found.]]
+* [[No pagination on search results]]
 
 ###For Advanced Users/Developers
 * [[Customizing in general]]
