@@ -20,6 +20,7 @@
 * [[How to add auto-populated field to property search?]]
 * [[No search results. None found.]]
 * [[No pagination on search results]]
+* [[Slow Backend]]
 
 ###For Advanced Users/Developers
 * [[Customizing in general]]
