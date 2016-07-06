@@ -1,6 +1,6 @@
 ## WP-Property Settings: The Display Tab
 
-This tutorial explains the Display tab in WP-Property Settings. This tab allows you to do many things. Make custom picture sizes that will let you to make posting pictures easier. Change the way you view property photos with the use of Fancy Box, Choose  to use pagination on the bottom of property pages and whether or not to show child properties.Manage Google map attributes and map thumbnail sizes. Select here which attributes you want to show once a property is pin pointed on your map.Change your currency and placement of symbols.![](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/a9caa366-displaytab.png)
+This tutorial explains the Display tab in WP-Property Settings. This tab allows you to do many things. Make custom picture sizes that will let you to make posting pictures easier. Change the way you view property photos with the use of Fancy Box, Choose  to use pagination on the bottom of property pages and whether or not to show child properties.Manage Google map attributes and map thumbnail sizes. Select here which attributes you want to show once a property is pin pointed on your map.Change your currency and placement of symbols.![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/a9caa366-displaytab.png)
 
 * * *
 
@@ -19,7 +19,7 @@ These are the settings for the **[property_overview]** shortcode. The shortcode 
 *   Show larger image of property when image is clicked using fancybox.
 *   Show pagination on bottom of results.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/d2cd51ed-display-tab2.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/d2cd51ed-display-tab2.png)
 
 These are the settings for Single Property Page.
 
@@ -40,7 +40,7 @@ You can set:
 
 *   Any property attributes from Properties/Settings/Developer tab to display in popup after a property on a map is clicked.
 
-![](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/a2bd1b2e-display-tab3.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/a2bd1b2e-display-tab3.png)
 
 You can set what attributes to show in property address field on Single Property Page, Property Listing Page, etc.
 
@@ -63,6 +63,4 @@ You can set:
 
 Sets:
 
-*   Labels. Use this menu to rename WP-Property components, for example if you are listing "Real Estate", or "Vehicles"(Singular Property: Default is "Property" and Plural Property: Default is "Properties", will change the label in the navigation menus).
-
-*   Contextual menus item setting - are displayed when a user clicks the "Help" tab in the top right corner of a page. Overview Page Contextual Help: i.e. "Properties"
+*   Labels.([Power Tools add-on](https://www.usabilitydynamics.com/product/wp-property-power-tools)) rename WP-Property components, for example if you are listing "Real Estate", or "Vehicles"(Singular Property: Default is "Property" and Plural Property: Default is "Properties", will change the label in the navigation menus).
