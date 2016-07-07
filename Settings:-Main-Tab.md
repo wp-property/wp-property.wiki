@@ -31,12 +31,13 @@ To avoid losing your changes during updates, copy property.php file to your temp
 * Sort Property stats by groups.
 * Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values
 
- **Single Post Template.**
+**Single Post Template.**
 The single post template file single.php in your theme will be used to render a Single Property page
 You can create your own single post template file single-property.php in your theme which will be used instead of single.php. More Details.
 Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
 
-** Page Template.** Select page template which you want to use on single Property page  
+** Page Template.**  
+Select page template which you want to use on single Property page  
 Page template will be used to render a Single Property page. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)
 Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
 
