@@ -45,6 +45,7 @@ Note, registered **WP-Property sidebars** are defined only in default **property
 ### Widget Sidebars
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab3.jpg)
 By default, WP-Property registers widget sidebars for Single Property page based on defined Property types. But you can disable any of them here.
+
 _Note, the following sidebar are added only on default **property.php** ( Default Property Template )._
 
 
