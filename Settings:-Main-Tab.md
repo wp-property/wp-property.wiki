@@ -19,6 +19,7 @@ WP-Property will work without a selected page, and will create a dynamic “prop
 
 Select template which will be used to render Single Property page.
 You also can redeclare selected template for specific Property on Edit Property page.
+
 Note, you can use Single or Page templates for building your own layouts via [SiteOrigin Page Builder](https://siteorigin.com/page-builder/) or another Layouts Framework.
 
 ##### Default Property Template.
@@ -35,11 +36,13 @@ _To avoid losing your changes during updates, copy **property.php** file to your
 ##### Single Post Template.
 _The single post template file **single.php** in your theme will be used to render a Single Property page_
 _You can create your own single post template file **single-property.php** in your theme which will be used instead of **single.php**. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)_
+
 _Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template._
 
 ##### Page Template. 
 You can select page template which you want to use on single Property page. 
 Page template will be used to render a Single Property page. [[More Details](https://developer.wordpress.org/themes/template-files-section/page-template-files/page-templates/)]
+
 Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template.
 
 ### Widget Sidebars
@@ -53,6 +56,8 @@ _Note, the following sidebar are added only on default **property.php** ( Defaul
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab4.jpg)
 
 Tells WP-Property which attribute you use for addresses, and uses the values stored in that attribute to get geographical information, such as coordinates, via Google Maps API, when a property is saved or updated.  If you notice that maps are not displaying on your site, it is likely that you have the wrong attribute, or no attribute, selected for the Address Attribute setting.
+
+_Note, Google Maps has its own limit of usage. You can provide Google Maps API license ( key ) above to increase limit. See more details [here.](https://developers.google.com/maps/documentation/javascript/usage#usage_limits)_
 
 This is how address attribute will looks on editing single property page
 
