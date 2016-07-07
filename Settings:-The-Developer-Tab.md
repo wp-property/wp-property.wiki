@@ -28,37 +28,37 @@ Search input field helps you set attribute visualization in property search widg
 
 *   Free text
 
-[![free text](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/14d4511d-free-text.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/14d4511d-free-text.png)
+[![free text](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/14d4511d-free-text.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/14d4511d-free-text.png)
 
 *   Text input range (Only for numeric attributes)
 
-[![textinputrange](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/e698cc44-textinputrange.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/e698cc44-textinputrange.png)
+[![textinputrange](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/e698cc44-textinputrange.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/e698cc44-textinputrange.png)
 
 *   Range Dropdown (Only for numeric attributes)
 
-[![rangedropdown](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)
+[![rangedropdown](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)
 
 *   Advanced Range Dropdown (Only for numeric attributes)
 
-[![advancedrange](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)
+[![advancedrange](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)
 
 *   DropDown Selection. (Provide list of values separated by comma. You can leave provided box empty and it will be populated with all existing values from this attribute.)
 
-[![dropdownselection](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/d67df74c-dropdownselection.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/d67df74c-dropdownselection.png)
+[![dropdownselection](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/d67df74c-dropdownselection.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/d67df74c-dropdownselection.png)
 
 *   Single Checkbox
 
-[![singlecheckbox](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/0524f659-singlecheckbox.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/0524f659-singlecheckbox.png)
+[![singlecheckbox](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/0524f659-singlecheckbox.png)](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/0524f659-singlecheckbox.png)
 
 *   Multi-Checkbox (Provide list of values separated by comma)
 
-[![multicheckbox](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/90760811-multicheckbox.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/90760811-multicheckbox.png)
+[![multicheckbox](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/90760811-multicheckbox.png)](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/90760811-multicheckbox.png)
 
 ### Data Entry
 
 Data Entry field can set attribute entry visualisation
 
-[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/25e6f275-dataentry.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/25e6f275-dataentry.png)
+[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/25e6f275-dataentry.png)](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/25e6f275-dataentry.png)
 
 ### Data Entry Fields description
 
