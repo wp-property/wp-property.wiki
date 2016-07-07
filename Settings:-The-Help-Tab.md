@@ -18,7 +18,7 @@ _
 *   Clear WPP Cache. Some shortcodes and widgets use cache, so the good practice is clear it after widget, shortcode changes.  
 *   You can set all properties to same property type.
 *   Memory Usage and Peak Memory Usage information can be found here too.
-*   You can Look up XML import([WP-Property: Importer](https://www.usabilitydynamics.com/product/wp-property-importer)) history, that shows last 500 imported items in descending order.
+*   You can Look up XML import([WP-Property: Importer add-on](https://www.usabilitydynamics.com/product/wp-property-importer)) history, that shows last 500 imported items in descending order.
 *   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
 
 
