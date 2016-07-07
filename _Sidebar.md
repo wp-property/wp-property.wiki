@@ -23,6 +23,7 @@
 * [[Slow Backend]]
 * [[Content moved to the left in some themes.]]
 * [[How to style Oembed field on single property page?]]
+* [[Google Map is not Showing]]
 
 ###For Advanced Users/Developers
 * [[Customizing in general]]
