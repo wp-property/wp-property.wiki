@@ -1,5 +1,7 @@
 This is showcase and some notes of the ‘Main’ tab located in WP-Property Settings.
 
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab.jpg)
+
 
 ### Default Property Page
 
