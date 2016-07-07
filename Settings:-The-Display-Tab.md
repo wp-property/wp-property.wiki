@@ -2,9 +2,9 @@
 
 This tutorial explains the Display tab in WP-Property Settings. This tab allows you to do many things. Make custom picture sizes that will let you to make posting pictures easier. Change the way you view property photos with the use of Fancy Box, Choose  to use pagination on the bottom of property pages and whether or not to show child properties.Manage Google map attributes and map thumbnail sizes. Select here which attributes you want to show once a property is pin pointed on your map.Change your currency and placement of symbols.![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/a9caa366-displaytab.png)
 
-* * *
-
 Sets image sizes used throughout the plugin. You can use default values or create your own.
+
+### Overview Shortcode
 
 These are the settings for the **[property_overview]** shortcode. The shortcode displays a list of all building / root properties. The display settings may be edited further by customizing the **plugins/wp-property/static/views/property-overview.php** file. To avoid losing your changes during updates, create a property-overview.php file in your template directory, which will be automatically loaded.
 
