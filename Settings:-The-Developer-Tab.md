@@ -128,11 +128,12 @@ Some attributes is used by Google Validator and Address Display functionality. T
 
  'state_code', 'country', 'country_code', 'postal_code'
 
-[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/df5970c8-geoattributes.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/df5970c8-geoattributes.png)[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/78de70ea-metaattributes.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/78de70ea-metaattributes.png)
+[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/df5970c8-geoattributes.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/df5970c8-geoattributes.png)
 
 ### Meta attributes
 
 Meta attributes are used for descriptions, on the back-end meta fields will be displayed as text areas. On the front-end they will be displayed as individual sections.
+[![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/78de70ea-metaattributes.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/78de70ea-metaattributes.png)
 
 ### Property Type Settings
 
