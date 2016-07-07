@@ -36,7 +36,7 @@ The single post template file single.php in your theme will be used to render a 
 You can create your own single post template file single-property.php in your theme which will be used instead of single.php. More Details.
 Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
 
-** Page Template.**  
+**Page Template.**  
 Select page template which you want to use on single Property page  
 Page template will be used to render a Single Property page. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)
 Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
