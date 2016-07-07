@@ -5,13 +5,10 @@
 This tutorial explains the Help tab in WP-Property Settings. This tab allows you to do many useful things that will help you_.
 _
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/f332af7d-help-tab-domain.png)
-
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/22293965-help-tab.png)
 
 * * *
 
-*   You have example of your domain name that can help you during a premium feature purchase.
 *   Restore Backup of WP-Property Configuration.
 *   Download Backup of Current WP-Property Configuration.
 *   Revalidate all addresses using your localization.
