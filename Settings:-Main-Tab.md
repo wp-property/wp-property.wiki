@@ -22,24 +22,25 @@ You also can redeclare selected template for specific Property on Edit Property 
 Note, you can use Single or Page templates for building your own layouts via [SiteOrigin Page Builder](https://siteorigin.com/page-builder/) or another Layouts Framework.
 
  **Default Property Template.**
-By default, WP-Property plugin uses custom property.php template for rendering Single Property page.
-The template contains predefined sections such as attributes list, map and registered sidebars areas.
-The display settings may be edited further by customizing the wp-content/plugins/wp-property/static/views/property.php file.
-To avoid losing your changes during updates, copy property.php file to your template directory, which will be automatically loaded.
+_By default, WP-Property plugin uses custom **property.php** template for rendering Single Property page._
+_The template contains predefined sections such as attributes list, map and registered sidebars areas._
+_The display settings may be edited further by customizing the wp-content/plugins/wp-property/static/views/property.php file._
+
+_To avoid losing your changes during updates, copy **property.php** file to your template directory, which will be automatically loaded._
 
    Additional settings for Default Property Template:
-* Sort Property stats by groups.
-* Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values
+* Sort Property stats by groups. (If you set up Groups for your attributes in Settings/Developer tab, attributes will be splitted by groups on single property page)
+* Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values 
 
 **Single Post Template.**
-The single post template file single.php in your theme will be used to render a Single Property page
-You can create your own single post template file single-property.php in your theme which will be used instead of single.php. More Details.
-Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
+_The single post template file **single.php** in your theme will be used to render a Single Property page_
+_You can create your own single post template file **single-property.php** in your theme which will be used instead of **single.php**. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)_
+_Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template._
 
 **Page Template.**  
-Select page template which you want to use on single Property page  
-Page template will be used to render a Single Property page. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)
-Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
+You can select page template which you want to use on single Property page. 
+Page template will be used to render a Single Property page. [[More Details](https://developer.wordpress.org/themes/template-files-section/page-template-files/page-templates/)]
+Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template.
 
 
 ### Address Attribute
