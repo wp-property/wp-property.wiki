@@ -4,12 +4,6 @@ This tutorial explains the Display tab in WP-Property Settings. This tab allows 
 
 * * *
 
-You can mark checkboxes:
-
-*   Load default CSS.
-*   Load WP-Property scripts on all front-end pages.
-*   Do not load theme-specific stylesheet.
-
 Sets image sizes used throughout the plugin. You can use default values or create your own.
 
 These are the settings for the **[property_overview]** shortcode. The shortcode displays a list of all building / root properties. The display settings may be edited further by customizing the **plugins/wp-property/static/views/property-overview.php** file. To avoid losing your changes during updates, create a property-overview.php file in your template directory, which will be automatically loaded.
