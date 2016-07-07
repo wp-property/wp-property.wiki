@@ -21,7 +21,7 @@ Select template which will be used to render Single Property page.
 You also can redeclare selected template for specific Property on Edit Property page.
 Note, you can use Single or Page templates for building your own layouts via [SiteOrigin Page Builder](https://siteorigin.com/page-builder/) or another Layouts Framework.
 
- **Default Property Template.**
+ **##Default Property Template.**
 _By default, WP-Property plugin uses custom **property.php** template for rendering Single Property page._
 _The template contains predefined sections such as attributes list, map and registered sidebars areas._
 _The display settings may be edited further by customizing the wp-content/plugins/wp-property/static/views/property.php file._
