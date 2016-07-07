@@ -1,8 +1,16 @@
 ## WP-Property Settings: The Display Tab
 
-This tutorial explains the Display tab in WP-Property Settings. This tab allows you to do many things. Make custom picture sizes that will let you to make posting pictures easier. Change the way you view property photos with the use of Fancy Box, Choose  to use pagination on the bottom of property pages and whether or not to show child properties.Manage Google map attributes and map thumbnail sizes. Select here which attributes you want to show once a property is pin pointed on your map.Change your currency and placement of symbols.![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/a9caa366-displaytab.png)
+This tutorial explains the Display tab in WP-Property Settings. This tab allows you to do many things. Make custom picture sizes that will let you to make posting pictures easier. Change the way you view property photos with the use of Fancy Box, Choose  to use pagination on the bottom of property pages and whether or not to show child properties.Manage Google map attributes and map thumbnail sizes. Select here which attributes you want to show once a property is pin pointed on your map.Change your currency and placement of symbols.
+
+### Image Sizes
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-display-tab.jpg)
 
 Sets image sizes used throughout the plugin. You can use default values or create your own.
+
+### Default Property image
+
+Setup image which will be used by default for all Properties without images.
+_Note, you also can setup default image for every Property type on Developer tab. So, that image will be used instead of current one._
 
 ### Overview Shortcode
 
