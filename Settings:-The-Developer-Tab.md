@@ -62,25 +62,25 @@ Data Entry field can set attribute entry visualisation
 
 ### Data Entry Fields description
 
-**Free Text** - for attributes with small amount of text.
-**Textarea** - a multi-line text input.
-**Text Editor** - a multi-line text input with ability to style the text.
-**Dropdown Selcetion** - is used to create a drop-down list. Specify you list of attributes separated by comma in the spacial box which you will see after you chose that type.
-**Advanced DropDown** - is used to create a drop-down list. Has ability to search within attributes while adding. Specify you list of attributes separated by comma in the spacial box which you will see after you chose that type.
-**Single Checkbox** - is used for boolean attributes with value yes or no(false or true).
-**Multi Checkbox** - are used for instances where a user may wish to select multiple options.
-**Radio** - for selecting one of many choices.
-**Number** - for numeric attributes.
-**Currency** - only for numeric attributes. Will add currency symbol to the value of attribute.
-**URL** - will show clickable link.
-**Oembed** - used to embed a video or another object. A protocol for site A (such as your blog) to ask site B (such as YouTube) for the HTML needed to embed content from site B.
-**Date and time picker** - allows the user to select date and time (no time zone)
-**Date picker** - is used for input fields that should contain a date.
-**Time picker** - allows the user to select a time (no time zone).
-**Color picker** - for choosing colors of your attributes. Will display color code.
-**Images Upload** - allow to upload images to the property. Do not have frontend view.
-**Files Upload** - allow to upload files to the property. Do not have frontend view.
-**File URL** - show link to file from your site.
+* **Free Text** - for attributes with small amount of text.
+* **Textarea** - a multi-line text input.
+* **Text Editor** - a multi-line text input with ability to style the text.
+* **Dropdown Selcetion** - is used to create a drop-down list. Specify you list of attributes separated by comma in the spacial box which you will see after you chose that type.
+* **Advanced DropDown** - is used to create a drop-down list. Has ability to search within attributes while adding. Specify you list of attributes separated by comma in the spacial box which you will see after you chose that type.
+* **Single Checkbox** - is used for boolean attributes with value yes or no(false or true).
+* **Multi Checkbox** - are used for instances where a user may wish to select multiple options.
+* **Radio** - for selecting one of many choices.
+* **Number** - for numeric attributes.
+* **Currency** - only for numeric attributes. Will add currency symbol to the value of attribute.
+* **URL** - will show clickable link.
+* **Oembed** - used to embed a video or another object. A protocol for site A (such as your blog) to ask site B (such as YouTube) for the HTML needed to embed content from site B.
+* **Date and time picker** - allows the user to select date and time (no time zone)
+* **Date picker** - is used for input fields that should contain a date.
+* **Time picker** - allows the user to select a time (no time zone).
+* **Color picker** - for choosing colors of your attributes. Will display color code.
+* **Images Upload** - allow to upload images to the property. Do not have frontend view.
+* **Files Upload** - allow to upload files to the property. Do not have frontend view.
+* **File URL** - show link to file from your site.
 
 ### Backend filters on All Properties page
 
