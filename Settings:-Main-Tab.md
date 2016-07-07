@@ -79,7 +79,7 @@ In order to show default Phone number you will need to add attribute with phone\
 [<img src="https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/ef830e27-property-main-tab.png" class="so-widget-image" width="972" height="570" />]: //storage.googleapis.com/media.usabilitydynamics.com/2012/02/ef830e27-property-main-tab.png
 [<img src="https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/690d5fdc-address-attribute.png" class="so-widget-image" width="825" height="511" />]: //storage.googleapis.com/media.usabilitydynamics.com/2012/02/690d5fdc-address-attribute.png
 
-**Advanced Options**
+### Advanced Options
 *  Enable Legacy Features. If checked deprecated features will be enabled. E.g.: Child Properties and Featured Properties Widgets, etc
 *  Enable 'Falls Under' deep depth. Allows to set child Property as parent.
 *  Disable WordPress update_post_caches() function. This may solve Out of Memory issues if you have a lot of Properties.
