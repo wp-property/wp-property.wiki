@@ -32,12 +32,12 @@ _To avoid losing your changes during updates, copy **property.php** file to your
 * Sort Property stats by groups. (If you set up Groups for your attributes in Settings/Developer tab, attributes will be splitted by groups on single property page)
 * Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values 
 
-**Single Post Template.**
+### Single Post Template.
 _The single post template file **single.php** in your theme will be used to render a Single Property page_
 _You can create your own single post template file **single-property.php** in your theme which will be used instead of **single.php**. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)_
 _Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template._
 
-**Page Template.**  
+### Page Template. 
 You can select page template which you want to use on single Property page. 
 Page template will be used to render a Single Property page. [[More Details](https://developer.wordpress.org/themes/template-files-section/page-template-files/page-templates/)]
 Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template.
