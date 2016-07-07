@@ -21,7 +21,7 @@ Select template which will be used to render Single Property page.
 You also can redeclare selected template for specific Property on Edit Property page.
 Note, you can use Single or Page templates for building your own layouts via [SiteOrigin Page Builder](https://siteorigin.com/page-builder/) or another Layouts Framework.
 
-#### Default Property Template.
+##### Default Property Template.
 _By default, WP-Property plugin uses custom **property.php** template for rendering Single Property page._
 _The template contains predefined sections such as attributes list, map and registered sidebars areas._
 _The display settings may be edited further by customizing the wp-content/plugins/wp-property/static/views/property.php file._
@@ -32,15 +32,20 @@ _To avoid losing your changes during updates, copy **property.php** file to your
 * Sort Property stats by groups. (If you set up Groups for your attributes in Settings/Developer tab, attributes will be splitted by groups on single property page)
 * Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values 
 
-#### Single Post Template.
+##### Single Post Template.
 _The single post template file **single.php** in your theme will be used to render a Single Property page_
 _You can create your own single post template file **single-property.php** in your theme which will be used instead of **single.php**. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)_
 _Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template._
 
-#### Page Template. 
+##### Page Template. 
 You can select page template which you want to use on single Property page. 
 Page template will be used to render a Single Property page. [[More Details](https://developer.wordpress.org/themes/template-files-section/page-template-files/page-templates/)]
 Note, registered **WP-Property sidebars** are defined only in default **property.php** template. You have to add them manually to your theme's template.
+
+### Widget Sidebars
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab3.jpg)
+By default, WP-Property registers widget sidebars for Single Property page based on defined Property types. But you can disable any of them here.
+_Note, the following sidebar are added only on default **property.php** ( Default Property Template )._
 
 
 ### Address Attribute
