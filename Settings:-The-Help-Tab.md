@@ -5,7 +5,9 @@
 This tutorial explains the Help tab in WP-Property Settings. This tab allows you to do many useful things that will help you_.
 _
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/f332af7d-help-tab-domain.png)![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/22293965-help-tab.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/f332af7d-help-tab-domain.png)
+
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/22293965-help-tab.png)
 
 * * *
 
