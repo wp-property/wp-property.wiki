@@ -19,6 +19,10 @@ _
 *   You can set all properties to same property type.
 *   Memory Usage and Peak Memory Usage information can be found here too.
 *   You can Look up XML import(Premium Feature) history, that shows last 500 imported items in descending order.
+*   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
+*   Disable automatic feature updates. If disabled, feature updates will not be downloaded automatically.
+*   Disable WordPress update_post_caches() function. This may solve Out of Memory issues if you have a lot of properties.
+*   Enable developer mode - some extra information displayed via Firebug console.
 
 _**You may append the export _**Feed** _URL with the following arguments:**_
 
@@ -29,8 +33,3 @@ _**You may append the export _**Feed** _URL with the following arguments:**_
 *   sort_by - number,
 *   property_type - string - Slug for the property type,
 *   format - string - "xml" or "json".
-
-*   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
-*   Disable automatic feature updates. If disabled, feature updates will not be downloaded automatically.
-*   Disable WordPress update_post_caches() function. This may solve Out of Memory issues if you have a lot of properties.
-*   Enable developer mode - some extra information displayed via Firebug console.
