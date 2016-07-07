@@ -2,12 +2,44 @@ This is showcase and some notes of the ‘Main’ tab located in WP-Property Set
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab.jpg)
 
+### Options
+*  Enable comments. (Enable ability to leave comments on single property pages)
+*  Enable revisions. (Enable revisions history on single property pages)
+*  Exclude Properties from regular search results. (Exclude Properties from the default WordPress Search widget)
+*  Automatically delete all Property images and attachments when a Property is deleted. (This option helps not storing extra data on your site)
 
 ### Default Property Page
 
 The page you want to use as the base of all your properties’ URLs, as well as the page to display the property search results.  For example, if the URL of your property page is http://usabilitydynamics.com/**real\_estate/**, then you properties will have the URLs of http://usabilitydynamics.com/real\_estate/**property\_name**/
 
 WP-Property will work without a selected page, and will create a dynamic “property” page.  However, we recommend selecting a real page since using the default setting can cause issues with certain themes because WP-Property has to attempt to guess what the page template should look like.
+
+### Single Property Template
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-main-tab2.jpg)
+
+Select template which will be used to render Single Property page.
+You also can redeclare selected template for specific Property on Edit Property page.
+Note, you can use Single or Page templates for building your own layouts via [SiteOrigin Page Builder](https://siteorigin.com/page-builder/) or another Layouts Framework.
+
+ **Default Property Template.**
+By default, WP-Property plugin uses custom property.php template for rendering Single Property page.
+The template contains predefined sections such as attributes list, map and registered sidebars areas.
+The display settings may be edited further by customizing the wp-content/plugins/wp-property/static/views/property.php file.
+To avoid losing your changes during updates, copy property.php file to your template directory, which will be automatically loaded.
+
+   Additional settings for Default Property Template:
+* Sort Property stats by groups.
+* Show Checkboxed Image instead of "Yes" and hide "No" for Yes/No values
+
+ **Single Post Template.**
+The single post template file single.php in your theme will be used to render a Single Property page
+You can create your own single post template file single-property.php in your theme which will be used instead of single.php. More Details.
+Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
+
+** Page Template.** Select page template which you want to use on single Property page  
+Page template will be used to render a Single Property page. [More Details.](https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post)
+Note, registered WP-Property sidebars are defined only in default property.php template. You have to add them manually to your theme's template.
+
 
 ### Address Attribute
 
