@@ -31,7 +31,7 @@ You can set up there:
 
 ### Google Maps
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-display-tab3.jpg)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-display-tab4.jpg)
 
 You can set up there:
 
