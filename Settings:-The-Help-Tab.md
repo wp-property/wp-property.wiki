@@ -4,9 +4,9 @@
 
 This tutorial explains the Help tab in WP-Property Settings. This tab allows you to do many useful things that will help you.
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/22293965-help-tab.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-help-tab-2.jpg)
 
-* * *
+You can set up here
 
 *   Restore Backup of WP-Property Configuration.
 *   Download Backup of Current WP-Property Configuration.
@@ -19,15 +19,20 @@ This tutorial explains the Help tab in WP-Property Settings. This tab allows you
 *   Memory Usage and Peak Memory Usage information can be found here too.
 *   Export All Properties to CSV file
 *   You can Look up XML import([WP-Property: Importer add-on](https://www.usabilitydynamics.com/product/wp-property-importer)) history, that shows last 500 imported items in descending order.
-_**You may append the export _**Feed** _URL with the following arguments:**_
 
-*   limit - number,
-*   per_page - number,
-*   starting_row - number,
-*   sort_order - number,
-*   sort_by - number,
-*   property_type - string - Slug for the property type,
-*   format - string - "xml" or "json".
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-help-tab2.jpg)
+
+*   You may append the export _**Feed** _URL with the following arguments:*
+
+  *   limit - number,
+  *   per_page - number,
+  *   starting_row - number,
+  *   sort_order - number,
+  *   sort_by - number,
+  *   property_type - string - Slug for the property type,
+  *   format - string - "xml" or "json".
+
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-help-tab3.jpg)
 
 *   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
 *   Delete Unattached Files
