@@ -14,25 +14,20 @@ _Note, you also can setup default image for every Property type on Developer tab
 
 ### Overview Shortcode
 
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-display-tab2.jpg)
+
 These are the settings for the **[property_overview]** shortcode. The shortcode displays a list of all building / root properties. The display settings may be edited further by customizing the **plugins/wp-property/static/views/property-overview.php** file. To avoid losing your changes during updates, create a property-overview.php file in your template directory, which will be automatically loaded.
 
 *   Thumbnail size.
+*   Default Type of Pagination. (Slider or numeric) _You always can set pagination type for specific shortcode or widget manually. Example: [property_overview pagination_type=numeric]_
 *   Show children properties.
 *   Show larger image of property when image is clicked using fancybox.
 *   Show pagination on bottom of results.
+*   Add sorting by Property's title.
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/d2cd51ed-display-tab2.png)
 
-These are the settings for Single Property Page.
 
-The display settings may be edited further by customizing the **plugins/wp-property/static/views/property.php** file. To avoid losing your changes during updates, create a property.php file in your template directory, which will be automatically loaded.
-
-*   Sort property stats by groups.
-
-*   Show Checkboxed Image instead of "true" and hide "false" for true/false values.
-*   Format phone number.
-
-You can set:
+### Google Maps
 
 *   Map Thumbnail Size      
 
