@@ -22,7 +22,7 @@ You can set up here
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/07/property-help-tab2.jpg)
 
-*   You may append the export _**Feed** _URL with the following arguments:*
+*  You may append the export _**Feed** _URL with the following arguments:
 
   *   limit - number,
   *   per_page - number,
