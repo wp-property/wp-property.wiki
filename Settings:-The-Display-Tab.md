@@ -40,6 +40,8 @@ You can set up there:
 *   Show Checkboxed Image instead of "true" and hide "false" for true/false values attributes to display in popup after a property on a map is clicked.
 *   Any property attributes from Properties/Settings/Developer tab to display in popup after a property on a map is clicked.
 
+***
+![](https://camo.githubusercontent.com/16b0df0506ed1633687f491718f9d315c12c2b4a/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f6d656469612e75736162696c69747964796e616d6963732e636f6d2f323031322f30322f61326264316232652d646973706c61792d746162332e706e67)
 ### Address Display
 
 You can set what attributes to show in property address field on Single Property Page, Property Listing Page, etc.
