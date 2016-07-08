@@ -2,8 +2,7 @@
 
 ## The Help Tab
 
-This tutorial explains the Help tab in WP-Property Settings. This tab allows you to do many useful things that will help you_.
-_
+This tutorial explains the Help tab in WP-Property Settings. This tab allows you to do many useful things that will help you.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/07/22293965-help-tab.png)
 
@@ -18,10 +17,8 @@ _
 *   Clear WPP Cache. Some shortcodes and widgets use cache, so the good practice is clear it after widget, shortcode changes.  
 *   You can set all properties to same property type.
 *   Memory Usage and Peak Memory Usage information can be found here too.
+*   Export All Properties to CSV file
 *   You can Look up XML import([WP-Property: Importer add-on](https://www.usabilitydynamics.com/product/wp-property-importer)) history, that shows last 500 imported items in descending order.
-*   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
-
-
 _**You may append the export _**Feed** _URL with the following arguments:**_
 
 *   limit - number,
@@ -31,3 +28,7 @@ _**You may append the export _**Feed** _URL with the following arguments:**_
 *   sort_by - number,
 *   property_type - string - Slug for the property type,
 *   format - string - "xml" or "json".
+
+*   Show Log. The log is always active, but the UI is hidden. If enabled, it will be visible in the admin sidebar.
+*   Delete Unattached Files
+*   Show XML Import History. Show last 500 imported items in descending order. ([WP-Property: Importer add-on](https://www.usabilitydynamics.com/product/wp-property-importer))
