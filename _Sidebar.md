@@ -32,11 +32,3 @@
 * [[Filters and Actions]]
 * [[Modules]]
 * [[Settings keys]]
-
-###Expanding
-* [[Theme Development]]
-* [[Extension Development]]
-
-###[[API Reference]]
-* [[REST]]
-* [[XML-RPC]]
