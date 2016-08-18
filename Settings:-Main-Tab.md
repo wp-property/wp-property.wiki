@@ -10,7 +10,7 @@ This is showcase and some notes of the ‘Main’ tab located in WP-Property Set
 
 ### Default Property Page
 
-The page you want to use as the base of all your properties’ URLs, as well as the page to display the property search results.  For example, if the URL of your property page is http://usabilitydynamics.com/**real\_estate/**, then you properties will have the URLs of http://usabilitydynamics.com/real\_estate/**property\_name**/
+The page you want to use as the base of all your properties’ URLs, as well as the page to display the property search results.  For example, if the URL of your property page is `http://usabilitydynamics.com/**real\_estate/**`, then you properties will have the URLs of `http://usabilitydynamics.com/real\_estate/**property\_name**/`
 
 WP-Property will work without a selected page, and will create a dynamic “property” page.  However, we recommend selecting a real page since using the default setting can cause issues with certain themes because WP-Property has to attempt to guess what the page template should look like.
 
