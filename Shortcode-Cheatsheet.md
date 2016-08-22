@@ -6,7 +6,7 @@ Developers can [learn more about WordPress shortcodes here](http://codex.wordpre
 
 ## About Attributes
 
-Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](https://usabilitydynamics.com/tutorials/wp-property-help/wp-property-settings-developer-tab//), you are able to edit default property attributes, plus create any custom attribute you would like.
+Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](https://github.com/wp-property/wp-property/wiki/Settings%3A-The-Developer-Tab), you are able to edit default property attributes, plus create any custom attribute you would like.
 
 * * *
 
@@ -75,7 +75,7 @@ Alternatively, the property gallery can also be called as a template from [prope
 `[property_overview template=property_gallery featured=true]`
 
 
-If you use ‘property_gallery’ as a template, you can pass new options to into the shortcode to configure the template. See [Property Gallery shortcode](https://www.usabilitydynamics.com/tutorials/wp-property-help/wp-property-premium-features-shortcode-cheat-sheet) for a full list of options.
+If you use ‘property_gallery’ as a template, you can pass new options to into the shortcode to configure the template. See [Property Gallery shortcode](https://github.com/wp-property/wp-property-slideshow/wiki/Overview) for a full list of options.
 
 | Shortcode | Type | Default | Description |
 | --- | --- | --- | --- |
