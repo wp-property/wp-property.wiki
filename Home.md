@@ -85,7 +85,10 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 
 ![360villas-sa.com](https://storage.googleapis.com/media.usabilitydynamics.com/360-Villas-WP-Property-Showcase-200x170.jpg "360villas-sa.com")
-![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Hamina-Asunnot-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")](http://giada-immobiliare.it)
+
+[360villas-sa.com](https://360villas-sa.com)
+
+![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Hamina-Asunnot-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")
 
 [giada-immobiliare.it](http://giada-immobiliare.it)
 
