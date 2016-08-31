@@ -233,13 +233,3 @@ Used to display property meta attributes on Single Property pages.
 | property_id | number | None. Meaning the shortcode will detect meta attribute from currently displayed property. | If not empty, result will show particular property, which ID is set |
 | include | a comma-separated list of file meta attribute's slugs that should be included in the list | None | The list of meta attributes to be included. If no meta checked, all available meta attributes will be shown. |
 
-### Property Terms shortcode
-
-Used to display property's taxonomies on Single Property pages.
-
-`[property_terms]`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| property_id | number | None. Meaning the shortcode will detect meta attribute from currently displayed property. | If not empty, result will show particular term, which ID is set |
-| taxonomy | csv | None | Renders Property terms of particular taxonomy |
