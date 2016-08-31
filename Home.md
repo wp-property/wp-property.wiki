@@ -1,4 +1,4 @@
-Welcome to the WP-Property wiki! - [View how it works.](https://player.vimeo.com/video/14280748?title=0&amp;byline=0&amp;portrait=)
+Welcome to the WP-Property wiki! - ### [View how it works.](https://player.vimeo.com/video/14280748?title=0&amp;byline=0&amp;portrait=)
 ***
 
 WP-Property is the most popular plugin for creating and managing highly customizable real estate, property management, and completely custom listing showcase websites. Our tutorials offer you step-by-step guidelines on how to setup and configure WP-Property to its full potential. 
