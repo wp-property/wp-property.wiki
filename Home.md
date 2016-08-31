@@ -93,25 +93,25 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 [phuket.net](http://phuket.net)
 
-![davidgrega.com](//storage.googleapis.com/media.usabilitydynamics.com/David-Grega-WP-Property-Showcase-200x170.jpg "davidgrega.com")(//davidgrega.com)
+![davidgrega.com](https://storage.googleapis.com/media.usabilitydynamics.com/David-Grega-WP-Property-Showcase-200x170.jpg "davidgrega.com")(https://davidgrega.com)
 
-![homesonthecosta.com](//storage.googleapis.com/media.usabilitydynamics.com/Homes-on-The-Costa-WP-Property-Showcase-200x170.jpg "homesonthecosta.com")(http://homesonthecosta.com)
+![homesonthecosta.com](https://storage.googleapis.com/media.usabilitydynamics.com/Homes-on-The-Costa-WP-Property-Showcase-200x170.jpg "homesonthecosta.com")(http://homesonthecosta.com)
 
 
-[homesonthecosta.com](http://homesonthecosta.com)
+[homesonthecosta.com](https://homesonthecosta.com)
 
-![tarekghazzaoui.com](//storage.googleapis.com/media.usabilitydynamics.com/Tarek-Ghazzaoui-WP-Property-Showcase-200x170.jpg "tarekghazzaoui.com")](http://tarekghazzaoui.com)
+![tarekghazzaoui.com](https://storage.googleapis.com/media.usabilitydynamics.com/Tarek-Ghazzaoui-WP-Property-Showcase-200x170.jpg "tarekghazzaoui.com")(http://tarekghazzaoui.com)
 
 [tarekghazzaoui.com](http://tarekghazzaoui.com)
 
-![giada-immobiliare.it](//storage.googleapis.com/media.usabilitydynamics.com/Giada-Immobiliare-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")](//giada-immobiliare.it)
+![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Giada-Immobiliare-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")(https://giada-immobiliare.it)
 
-[giada-immobiliare.it](//giada-immobiliare.it)
+[giada-immobiliare.it](https://giada-immobiliare.it)
 
-![kiheiproperties.com](//storage.googleapis.com/media.usabilitydynamics.com/Kihei-Properties-WP-Property-Showcase-200x170.jpg "kiheiproperties.com")](http://kiheiproperties.com)
+![kiheiproperties.com](https://storage.googleapis.com/media.usabilitydynamics.com/Kihei-Properties-WP-Property-Showcase-200x170.jpg "kiheiproperties.com")(http://kiheiproperties.com)
 
 [kiheiproperties.com](http://kiheiproperties.com)
 
-![vanwall.com](//storage.googleapis.com/media.usabilitydynamics.com/Van-Wall-WP-Property-Showcase.jpg "vanwall.com")(http://vanwall.com)
+![vanwall.com](https://storage.googleapis.com/media.usabilitydynamics.com/Van-Wall-WP-Property-Showcase.jpg "vanwall.com")(http://vanwall.com)
 
 [vanwall.com](http://vanwall.com)
