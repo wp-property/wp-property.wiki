@@ -9,6 +9,12 @@ Although WP-Property can handle so much more than real estate. Showcase any kind
 For quick reference, the [WP-Property Shortcode Cheatsheet](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) gives you a compiled list of all the shortcodes available in the core version of WP-Property.  
 
 ***
+
+#### Do you want to see the plugin in action? Just proceed to our [Madison](madison.ci.usabilitydynamics.com) and [Denali](denali.ci.usabilitydynamics.com) Demo sites.
+
+#### We also created Free theme [Avalon](https://github.com/wp-property/wp-avalon/wiki) especially for WP-Property plugin
+***
+
 ### More than a Plugin – A Real Estate Management System!
 
 *   Not just a mere plugin, but a whole real estate management system at your fingertips!
