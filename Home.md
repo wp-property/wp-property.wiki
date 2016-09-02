@@ -97,7 +97,7 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 ![homesonthecosta.com](https://storage.googleapis.com/media.usabilitydynamics.com/Homes-on-The-Costa-WP-Property-Showcase-200x170.jpg "homesonthecosta.com")
 
-[homesonthecosta.com](https://homesonthecosta.com)
+[homesonthecosta.com](http://homesonthecosta.com)
 
 ![tarekghazzaoui.com](https://storage.googleapis.com/media.usabilitydynamics.com/Tarek-Ghazzaoui-WP-Property-Showcase-200x170.jpg "tarekghazzaoui.com")
 
@@ -105,7 +105,7 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 ![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Giada-Immobiliare-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")
 
-[giada-immobiliare.it](https://giada-immobiliare.it)
+[giada-immobiliare.it](http://giada-immobiliare.it)
 
 ![kiheiproperties.com](https://storage.googleapis.com/media.usabilitydynamics.com/Kihei-Properties-WP-Property-Showcase-200x170.jpg "kiheiproperties.com")
 
