@@ -68,17 +68,6 @@ For quick reference, the [WP-Property Shortcode Cheatsheet](https://github.com/w
 *   **Property Search.** Display a highly customizable property search form.
 *   **Property Gallery.** List of all images attached to the current property
 
-### Shortcodes
-
-*   **[[property_overview]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Displays a list of properties. In it's most basic form, it will return all the published properties on your site.
-*   **[[property_terms]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Renders property terms for specific taxonomy.
-*   **[[property_meta]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **shortcode for Single Property page that renders property meta.
-*   **[[property_search]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Renders a search form, much like the Property Search widget. In it's most basic form it will display the first 5 attributes that you have selected as being searchable in the Developer tab.
-*   **[[property_map]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Displays property maps from single property pages.
-*   **[[property_attribute]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Outputs the value of an attribute for a specific property. The current property is targeted by default. Properties other than the current one can be specified using their property ID number.
-*   **[[featured_properties]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Queries only those properties that have been given Featured status.
-*   **[[list_attachments]](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) **Displays attachments of a property, can also be used in a post. Ported over from List Attachments Shortcode plugin. If plugin exists, the WP-Property version of shortcode is not loaded.
-
 ### Add-ons and Themes
 
 WP-Property highly recommends free [WP-Property: Terms](https://github.com/wp-property/wp-property-terms/wiki) Add-on which allows you to manage Taxonomies for your Properties! Just imagine that you are getting not just native WordPress terms, but you can use terms as posts. Every term of WP-Property's taxonomy has own Single page, content, thumbnails and everything else what is available for native WordPress Posts. It adds absolutely new level of managing your Real Estate site!
@@ -92,7 +81,7 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 ![360villas-sa.com](https://storage.googleapis.com/media.usabilitydynamics.com/360-Villas-WP-Property-Showcase-200x170.jpg "360villas-sa.com")
 
-[360villas-sa.com](https://360villas-sa.com)
+[360villas-sa.com](https://360villas-sa.com)|
 
 ![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Hamina-Asunnot-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")
 
