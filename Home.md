@@ -46,7 +46,6 @@ For quick reference, the [WP-Property Shortcode Cheatsheet](https://github.com/w
 *   Flexible Search.
 *   Pagination and sorting works on search results.
 *   Property result pagination via AJAX.
-*   Property queries by custom attributes.
 *   Localized Google Maps.
 *   Customizable templates for different property types.
 *   SEO friendly URLs generated for every property, following the WordPress format.
