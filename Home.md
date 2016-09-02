@@ -81,7 +81,9 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 ![360villas-sa.com](https://storage.googleapis.com/media.usabilitydynamics.com/360-Villas-WP-Property-Showcase-200x170.jpg "360villas-sa.com")
 
-[360villas-sa.com](https://360villas-sa.com)|![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Hamina-Asunnot-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")
+[360villas-sa.com](http://360villas-sa.com)
+
+![giada-immobiliare.it](https://storage.googleapis.com/media.usabilitydynamics.com/Hamina-Asunnot-WP-Property-Showcase-200x170.jpg "giada-immobiliare.it")
 
 [giada-immobiliare.it](http://giada-immobiliare.it)
 
@@ -91,8 +93,9 @@ WP-Property’s focus on flexibility means that it’s versatile application is 
 
 ![davidgrega.com](https://storage.googleapis.com/media.usabilitydynamics.com/David-Grega-WP-Property-Showcase-200x170.jpg "davidgrega.com")
 
-![homesonthecosta.com](https://storage.googleapis.com/media.usabilitydynamics.com/Homes-on-The-Costa-WP-Property-Showcase-200x170.jpg "homesonthecosta.com")
+[davidgrega.com](http://davidgrega.com)
 
+![homesonthecosta.com](https://storage.googleapis.com/media.usabilitydynamics.com/Homes-on-The-Costa-WP-Property-Showcase-200x170.jpg "homesonthecosta.com")
 
 [homesonthecosta.com](https://homesonthecosta.com)
 
