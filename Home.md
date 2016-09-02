@@ -35,7 +35,7 @@ For quick reference, the [WP-Property Shortcode Cheatsheet](https://github.com/w
 *   List vehicles, hotel reservations, farm animals and much more.
 *   Versatile application, limited only by your imagination
 
-### Features
+### Other Features
 
 *   Flexible Extendable Filter on properties overview page.
 *   Any amount of custom attributes (fields) and property types.
