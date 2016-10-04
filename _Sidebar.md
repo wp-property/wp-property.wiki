@@ -33,3 +33,7 @@
 * [[Modules]]
 * [[Settings keys]]
 
+###Troubleshooting 
+* [[First steps to investigate any issue]]
+* [[Parse error: syntax error, unexpected T_STRING]]
+* [[Can I use your products with my theme?]]
