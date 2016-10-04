@@ -36,4 +36,4 @@
 ###Troubleshooting 
 * [[First steps to investigate any issue]]
 * [[Parse error: syntax error, unexpected T_STRING]]
-* [[Can I use your products with my theme?]]
+* [[Can I use your product with my theme?]]
