@@ -14,6 +14,7 @@
 * [[Shortcode Cheatsheet]]
 
 ###FAQ
+* [[Can I use your product with my theme?]]
 * [[How to add auto populated field to search?]]
 * [[How to add,delete,attach images?]]
 * [[Accessing WP Property with a non admin user role]]
@@ -36,4 +37,4 @@
 ###Troubleshooting 
 * [[First steps to investigate any issue]]
 * [[Parse error: syntax error, unexpected T_STRING]]
-* [[Can I use your product with my theme?]]
+
