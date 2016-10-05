@@ -3,8 +3,8 @@
 
 ###Intro
 * [[Home]]
-* [Installing](Installing-WP-Property)
-* [Translating](Translating-WP-Property)
+* [Installing](installing-wp-property)
+* [Translating](translating-wp-property)
 
 ###Get Started
 * [[Settings: Main Tab]]
