@@ -28,7 +28,7 @@
 ###For Advanced Users/Developers
 * [General Customization](General-Customization-of-WP-Property)
 * [Customization of Property Overview Template](WP-Property-customization-customize-property-overview-template)
-* [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property)
+* [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property?)
 * [Filters and Actions](WP-Property-Filters-and-Actions)
 * [Modules](WP-Property-Modules)
 * [Settings keys](WP-Property-Settings-keys)
