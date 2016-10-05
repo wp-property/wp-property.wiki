@@ -2,7 +2,7 @@
 
 ###Intro
 * [[Home]]
-* [[Installing]]
+* [[Installing](Installing WP Property)]
 * [[Translating]]
 
 ###Get Started
