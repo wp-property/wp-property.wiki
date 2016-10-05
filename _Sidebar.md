@@ -14,7 +14,7 @@
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
 ###FAQ
-* [Can I use WP-Property with my theme?](WP-Property-third-party-Theme)
+* [Can I use WP-Property with any theme?](Can-I-use-WP-Property-with-my-theme%3F)
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-search-in-WP-Property-plugin?)
 * [How to add, delete, attach images?](How-to-add-delete-attach-images-in-WP-Property-plugin?)
 * [How to accessing WP Property with a non admin user role](Accessing-WP-Property-without-an-admin-user)
@@ -23,7 +23,7 @@
 * [When the Back-end and/or Front-end performance is slow after activation?](Slow-Back-end-Front-end-performance-when-WP-Property-is-activated.)
 * [Why did the content move to the left in third party themes?](Why-did-the-content-move-to-the-left-in-third-party/other-themes-in-WP-Property)
 * [How to style Oembed field on single property page?](Styling-Oembed-field-in-WP-Property-on-Single-property-page.)
-* [Why is the Google Map is not Showing?](Google-Map-not-showing-in-WP-Property)
+* [Why is the Google Map is not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
 ###For Advanced Users/Developers
 * [General Customization](General-Customization-of-WP-Property)
