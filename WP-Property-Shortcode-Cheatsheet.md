@@ -6,46 +6,46 @@ Developers can [learn more about WordPress shortcodes here](http://codex.wordpre
 
 ## About Attributes
 
-Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](https://github.com/wp-property/wp-property/wiki/Settings%3A-The-Developer-Tab), you are able to edit default property attributes, plus create any custom attribute you would like.
+Attributes describe specific characteristics of your properties, such as price, address, bedroom count and etc. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](https://github.com/wp-property/wp-property/wiki/Settings%3A-The-Developer-Tab), you are able to edit default property attributes or create any custom attribute you would like.
 
 * * *
 
-Property Overview shortcode is used to display a list of properties.  In it's most basic form, it will return all the published properties on your site:
+Property Overview shortcode is used to display a list of all properties ([Example](http://www.har.com/search/dosearch?for_sale=1&quicksearch=houston)).  In it's most basic form, it will return all the published properties on your site:
 
 `[property_overview]`
 
-More advanced things can be set by combining multiple attributes together.  For instance, to list all properties with either one or three bathrooms and with anywhere from two to four bedrooms:
+More advanced functions can be set by combining multiple attributes together.  For instance, to list all properties with either one or three bathrooms and with anywhere from two to four bedrooms use the below shortcode:
 
 `[property_overview bathrooms=1,3 bedrooms=2-4]`
 
-You can also specify certain settings in the shortcode, such as the number of results you want to display per page:
+You can also specify the number of results displayed per page:
 
 `[property_overview bathrooms=1,3 bedrooms=2-4 per_page=10]`
 
 ## Featured Overview
 
-To display list of featured properties on your site you can use following shortcode
+To display a list of featured properties on your site you can use the following shortcode:
 
 `[property_overview featured=true]`
 
 
 ## Sorting
 
-By default "Menu Order" is used to sort properties.  However, you can also sort by using almost any other attribute.  The first step is to turn the sorter on, like so: `[property_overview sorter=on]` To set the order, use the **sort_by** option, the two possible options are ASC and DESC, which stand for ascending and descending, respectively.  In the following example we sort by price, with the highest price on top. `[property_overview sorter=on sort_by=price sort_order=DESC]`
+By default "Menu Order" is used to sort properties. However, you can also sort properties by using other attribute.  The first step is to turn the sorter on, as listed here: `[property_overview sorter=on]` To set the order, use the **sort_by** option. There are two options you can choose from: ascending and descending. In the following example we sort by price, with the highest price listed first (hence descending). `[property_overview sorter=on sort_by=price sort_order=DESC]`
 
-You can sort your properties overview by:
+To sort properties by Overview, please use the following:
 
-*   `date ( post_date ). Date when property was added.`
+*   `date ( post_date ). The date when property was added.`
 *   `property title (post_title). Title of the property.`
-*   `modified date ( post_modified ). Date of last update.`
-*   `random ( random ). Random order.`
-*   `menu order ( menu_order ). Sort your properties manually. See option on Edit Property page.`
-*   `property attribute ( price, bedrooms, bathrooms, area, etc ).`
+*   `modified date ( post_modified ). The date of last modification.`
+*   `random ( random ). Randomizes properties.`
+*   `menu order ( menu_order ). Sort your properties manually, you can find this option on the "Edit Page".`
+*   `property attribute ( price, bedrooms, bathrooms, area, etc ). The overview page can be sorted by any attribute.`
 
 
 ## Address Attributes
 
-Address-related attributes deserve a special mention. When you save or update a property, Google validates the address, and loads the country, country_code, state, state_code, city, county, route, street_number, postal_code into their own attributes. These attributes can be used to filter or "query" your properties. For example, the following shortcode will load all properties in the state of New York, if you add that attribute to Property Attributes tab on Properties/Settings/Developer page.
+Address-related attributes deserve a special mention. When you save or update the property, Google validates the address, and loads the country, country code, state, postal code, city, county, street number, zip code into respective fields. These attributes can be used to filter or "query" your properties. For example, the below shortcode will load all properties in the state of New York. if you add that attribute to Property Attributes tab on Properties/Settings/Developer page.
 
 `[property_overview state_code=NY]`
 
@@ -54,11 +54,11 @@ Address-related attributes deserve a special mention. When you save or update a 
 
 Certain values will be dynamically replaced by WP-Property. Specifically, 'post_id', ‘post_parent’ and ‘property_type’ are replaceable.
 
-A practical example would be if you want to list all the listings that are a child of the current property:
+A practical example would be if you want to display all the listings that are a child of the current property:
 
 `[property_overview post_parent=post_id]`
 
-Or, if you want to list all listings that are children of the same parent (i.e. siblings) of the current property:
+Or, if you want to show all listings that are children of the same parent (i.e. siblings) of the current property:
 
 `[property_overview post_parent=post_parent]`
 
