@@ -14,7 +14,7 @@
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
 ###FAQ
-* [Can I use WP-Property with any theme?](Can-I-use-WP-Property-with-my-theme%3F)
+* [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-search-in-WP-Property-plugin?)
 * [How to add, delete, attach images?](How-to-add-delete-attach-images-in-WP-Property-plugin?)
 * [How to accessing WP Property with a non admin user role](Accessing-WP-Property-without-an-admin-user)
@@ -27,7 +27,7 @@
 
 ###For Advanced Users/Developers
 * [General Customization](General-Customization-of-WP-Property)
-* [Customization of Property Overview Template](WP-Property-customization-customize-property-overview-template)
+* [Customization of "Property Overview" Template](WP-Property-customization-customize-property-overview-template)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
 * [Filters and Actions](WP-Property-Filters-and-Actions)
 * [Composer Modules](Composer-Module-Development-for-WP-Property)
