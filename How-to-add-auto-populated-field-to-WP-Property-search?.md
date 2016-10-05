@@ -1,4 +1,4 @@
-Steps:
+Getting Started:
 
 1. Create required attributes in Properties/Settings/Developer tab.
 
