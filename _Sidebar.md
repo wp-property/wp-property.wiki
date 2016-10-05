@@ -26,7 +26,7 @@
 * [[Google Map is not Showing]]
 
 ###For Advanced Users/Developers
-* [[Customizing in general]]
+* [Customizing in general](General-Customization-of-WP-Property)
 * [[Customizing Property Overview]]
 * [[How to override some functions?]]
 * [[Filters and Actions]]
