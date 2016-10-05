@@ -15,15 +15,15 @@
 
 ###FAQ
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
-* [How to add auto populated field to search?](How-to-add-auto-populated-field-to-search-in-WP-Property-plugin?)
-* [How to add, delete, attach images?](How-to-add-delete-attach-images-in-WP-Property-plugin?)
-* [How to accessing WP Property with a non admin user role](Accessing-WP-Property-without-an-admin-user)
-* [What to do when getting the following error: No search results. None found.](WP-Property-Search:-No-search-results-None-found.)
+* [How to add auto populated field to search?](How-to-add-auto-populated-field-to-WP-Property-search%3F)
+* [How to add, delete, attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
+* [How to accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
+* [What to do when getting the following error: No search results. None found.](WP-Property-Search:-No-search-results.-None-found.)
 * [What to do when the following error occurs: No pagination on search results](No-pagination-on-WP-Property-search-results)
-* [When the Back-end and/or Front-end performance is slow after activation?](Slow-Back-end-Front-end-performance-when-WP-Property-is-activated.)
-* [Why did the content move to the left in third party themes?](Why-did-the-content-move-to-the-left-in-third-party/other-themes-in-WP-Property)
-* [How to style Oembed field on single property page?](Styling-Oembed-field-in-WP-Property-on-Single-property-page.)
-* [Why is the Google Map is not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
+* [Slow Back-end and/or Front-end performance is slow after activation?](Slow-Backend-and-or-Frontend-performance-when-WP-Property-is-activated%3F)
+* [Why did the content move to the left in third party themes?](Why-does-the-content-move-to-the-side-in-WP-Property%3F)
+* [How to style Oembed field on a Single Property Page in WP Property?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
+* [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
 ###For Advanced Users/Developers
 * [General Customization](General-Customization-of-WP-Property)
