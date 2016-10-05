@@ -2,7 +2,7 @@
 
 
 ###Intro
-* [[Home]]
+* [Home](home)
 * [Installing](installing-wp-property)
 * [Translating](translating-wp-property)
 
