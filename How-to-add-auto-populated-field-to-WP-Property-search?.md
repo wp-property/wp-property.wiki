@@ -6,7 +6,9 @@ Steps:
 
 3. Tick off the "Searchable" check box. 
 
-4. In the Search Input choose "Drop Down" selection for any "location" attributes and insert whatever data you want to be displayed on the Frontend, in the box below.
+4. In the Search Input choose "Drop Down" selection for any "location" attribute.
+
+5. Type in whatever data (As you see I have cities, that are all separated by a comma) you want to be displayed on the Frontend, in the box below.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/prop_search_.png)
 
@@ -16,6 +18,6 @@ Steps:
 
 7. If you need to search within specific Property Types, you can do so in this section. 
 
-8. You can group your attributes, Sort them, Use Pagination, choose how many items will be displayed on one page and do a Strict Search (This will allow you to narrow down your search to specific attributes). 
+8. You can group your attributes, sort them, use pagination, choose how many items will be displayed on one page and do a strict Search (This will allow you to narrow down your search to specific attributes). 
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/sidebar.png)
