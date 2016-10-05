@@ -10,9 +10,9 @@ For quick reference, the [WP-Property Shortcode Cheatsheet](http://github.com/wp
 
 ***
 
-#### Do you want to see the plugin in action? Just proceed to our [Madison](https://madison.ci.usabilitydynamics.com) and [Denali](http://denali.ci.usabilitydynamics.com) Demo sites.
+#### Do you want to see the plugin in action? Just proceed to our [Madison](https://madison.ci.usabilitydynamics.com) and [Denali](http://denali.ci.usabilitydynamics.com) Themes Demo sites.
 
-#### We also created Free theme [Avalon](https://github.com/wp-property/wp-avalon/wiki) especially for WP-Property plugin
+#### We also created Free theme [Avalon](https://www.usabilitydynamics.com/product/avalon) especially for WP-Property plugin
 ***
 
 ### More than a Plugin – A Real Estate Management System!
