@@ -57,7 +57,7 @@ _Note, the following sidebar are added only on default **property.php** ( Defaul
 
 Tells WP-Property which attribute you use for addresses, and uses the values stored in that attribute to get geographical information, such as coordinates, via Google Maps API, when a property is saved or updated.  If you notice that maps are not displaying on your site, it is likely that you have the wrong attribute, or no attribute, selected for the Address Attribute setting.
 
-_Note, Google Maps has its own limit of usage. You can provide Google Maps API license ( key ) above to increase limit. See more details [here.](https://developers.google.com/maps/documentation/javascript/usage#usage_limits)_
+**Note**, Google Maps has its own limit of usage. You can provide Google Maps API license ( key ) above to increase limit. See more details [here.](https://developers.google.com/maps/documentation/javascript/usage#usage_limits)
 
 This is how address attribute will looks on editing single property page
 
