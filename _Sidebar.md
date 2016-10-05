@@ -9,9 +9,9 @@
 ###Get Started
 * [Settings: Main Tab](WP-Property-Settings-Main-Tab)
 * [Settings: The Display Tab](WP-Property-Settings-The-Display-Tab)
-* [Settings: The Developer Tab](WP-Property Settings: The Developer Tab)
-* [Settings: The Help Tab](WP-Property Settings: The Help Tab)
-* [Shortcode Cheatsheet](WP-Property Shortcode Cheatsheet)
+* [Settings: The Developer Tab](WP-Property-Settings-The-Developer-Tab)
+* [Settings: The Help Tab](WP-Property-Settings-The-Help-Tab)
+* [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
 ###FAQ
 * [[Can I use WP-Property with my theme?]]
