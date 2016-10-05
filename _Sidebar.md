@@ -14,6 +14,7 @@
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
 ###FAQ
+* [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-WP-Property-search%3F)
 * [How to add, delete, attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
@@ -34,6 +35,4 @@
 * [Settings keys](WP-Property-Settings-keys)
 
 ###Troubleshooting 
-* [How to investigate any issue](How-to-investigate-issues-problems)
-* [Parse error: syntax error, unexpected T_STRING](Parse-error:-syntax-error,-unexpected-T_STRING-in-WP-Property)
-
+* [Parse error: syntax error, unexpected T_STRING in WP Property](Parse-error:-syntax-error,-unexpected-T_STRING)
