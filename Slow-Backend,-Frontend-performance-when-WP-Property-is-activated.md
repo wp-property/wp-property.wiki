@@ -1,1 +1,0 @@
-We recommend to use Memcached for "Object Caching" which can have a significant improvement on backend, and frontend, performance.  
