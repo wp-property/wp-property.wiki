@@ -1,0 +1,4 @@
+This can cause blank screen on your site or Fatal Errors.
+Please use PHP 5.4 or higher on your server.
+
+For reference, view this [Ticket](https://github.com/cakephp/debug_kit/issues/142). 
