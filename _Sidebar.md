@@ -4,7 +4,7 @@
 ###Intro
 * [[Home]]
 * [Installing](Installing-WP-Property)
-* [[Translating]]
+* [Translating](Translating WP-Property)
 
 ###Get Started
 * [[Settings: Main Tab]]
