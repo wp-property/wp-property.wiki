@@ -6,11 +6,11 @@ WP-Property is the most popular plugin for creating and managing highly customiz
 Although WP-Property can handle so much more than real estate. Showcase any kind of entity you want, from livestock, golf carts, to properties and products, experiencing unparalleled ease of use and flexibility on the way.
 
 ***
-For quick reference, the [WP-Property Shortcode Cheatsheet](https://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) gives you a compiled list of all the shortcodes available in the core version of WP-Property.  
+For quick reference, the [WP-Property Shortcode Cheatsheet](http://github.com/wp-property/wp-property/wiki/Shortcode-Cheatsheet) gives you a compiled list of all the shortcodes available in the core version of WP-Property.  
 
 ***
 
-#### Do you want to see the plugin in action? Just proceed to our [Madison](https://madison.ci.usabilitydynamics.com) and [Denali](https://denali.ci.usabilitydynamics.com) Demo sites.
+#### Do you want to see the plugin in action? Just proceed to our [Madison](https://madison.ci.usabilitydynamics.com) and [Denali](http://denali.ci.usabilitydynamics.com) Demo sites.
 
 #### We also created Free theme [Avalon](https://github.com/wp-property/wp-avalon/wiki) especially for WP-Property plugin
 ***
