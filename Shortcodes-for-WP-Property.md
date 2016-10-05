@@ -4,68 +4,67 @@ This page is a summary of the shortcodes available in the WP-Property Premium Fe
 
 ## About Attributes
 
-Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab](http://www.usabilitydynamics.com/tutorials/wp-property-help/wp-property-settings-developer-tab), you are able to edit default property attributes, plus create any custom attribute you would like.
-
+Attributes describe specific characteristics of your properties, such as price or address. Attributes can be accessed and manipulated with shortcode. On the [WP-Property Developer tab]([To learn more about Developer Tab, click here](http://www.usabilitydynamics.com/tutorials/wp-property-help/wp-property-settings-developer-tab)), you are able to edit default property attributes or create any attribute you can think of.
 * * *
 
 ## PDF Flyer Shortcode (Premium)
 
-The PDF flyer is a premium feature that generates a PDF version of a property.  Links to the PDF flyer can be inserted into post content, property content, or a text widget. The plugin will automatically link to the PDF flyer of the property that is currently being displayed.
+The PDF flyer is an add-on that generates PDF version of your property. Links to the PDF flyer can be inserted into a post content, property content, or a text widget. The plugin will automatically link to the PDF flyer of the property that is currently being displayed.
 
-_Example:returns a html link to the PDF Flyer you can use:_
+_Example: Returns html link to the PDF Flyer you can use:_
 
 **`[property_flyer]`**
 
-_Example:returns a html link to the PDF Flyer with custom title:_
+_Example: Returns html link to the PDF Flyer with a custom title:_
 
 **`[property_flyer title='PDF Flyer']`**
 
-_Example:returns the raw URL to the PDF Flyer (for use in custom html):_
+_Example: Returns the raw URL to the PDF Flyer (for use in custom html):_
 
 **`[property_flyer urlonly='yes']`**
 
-_Example: for use with a custom CSS class:_
+_Example: For the use with a custom CSS class:_
 
 ****`[property_flyer class='custom_css_class']`****
 
-_Example:returns url_to_custom_image with a link to the PDF Flyer:_
+_Example: Returns url_to_custom_image with a link to the PDF Flyer:_
 
 ****`[property_flyer image='url_to_custom_image']`****
 
 | Shortcode | Type | Default | Description |
 | --- | --- | --- | --- |
-| title | string | PDF Flyer | Returns a html link to the PDF Flyer with custom title. |
+| title | string | PDF Flyer | Returns html link to the PDF Flyer with a custom title. |
 | urlonly | yes/no | yes | Returns the raw URL to the PDF FLyer (for use in custom html). |
 | class | string | custom_css_class | For use with a custom CSS class |
 | image | string | url_to_custom_image | Returns url_to_custom_image with a link to the PDF Flyer |
 
-Settings can be found under Properties/PDF Lists page, which can be enable on Properties/Settings PDF page.
+Settings can be found under Properties/PDF Lists page, which can be enabled on Properties/Settings PDF page.
 
 **`[wpp_pdf_list]`**
 
-_Example: returns a formatted HTML link to the PDF List:_
+_Example: Returns a formatted HTML link to the PDF List:_
 
 **`[wpp_pdf_list name='list_name']`**
 
-_Example: returns a html link to the PDF List with custom title:_
+_Example: Returns html link to the PDF List with custom title:_
 
 **`[wpp_pdf_list name='list_name' title='PDF Flyer']`**
 
-_Example: returns the raw URL to the PDF List (for use in custom html):_
+_Example: Returns raw URL to the PDF List (for use in custom html):_
 
 **`[wpp_pdf_list name='list_name' urlonly='yes']`**
 
-_Example: for use with a custom CSS class:_
+_Example: For use with a custom CSS class:_
 
 **`[wpp_pdf_list name='list_name' class='custom_css_class']`**
 
-_Example: returns url_to_custom_image with a link to the PDF List:_
+_Example: Returns url_to_custom_image with a link to the PDF List:_
 
 **`[wpp_pdf_list name='list_name' image='url_to_custom_image']`**
 
-## Supermap Shortcodes (Premium)
+## Super Map Shortcodes (add-on)
 
-Supermap is an “overview” map of either all your properties, or select few.  It follows the same rules as [property_overview] shortcode.  You can [see the supermap in action here](http://denali.usabilitydynamics.com). Or you can see a [few example of the supermap here](http://denali.usabilitydynamics.com/supermap).
+Super Map is an “overview” map of either all your properties. They follow the same rules as [property_overview] shortcodes.  You can [see the supermap in action here](http://denali.usabilitydynamics.com). Or you can see a [few example of the supermap here](http://denali.usabilitydynamics.com/supermap).
 
 The most basic configuration for the supermap is to simply show all the properties:
 
