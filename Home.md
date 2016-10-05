@@ -69,7 +69,7 @@ For quick reference, the [WP-Property Shortcode Cheatsheet](http://github.com/wp
 
 ### Add-ons and Themes
 
-WP-Property highly recommends free [WP-Property: Terms](https://github.com/wp-property/wp-property-terms/wiki) Add-on which allows you to manage Taxonomies for your Properties! Just imagine that you are getting not just native WordPress terms, but you can use terms as posts. Every term of WP-Property's taxonomy has own Single page, content, thumbnails and everything else what is available for native WordPress Posts. It adds absolutely new level of managing your Real Estate site!
+WP-Property highly recommends free [WP-Property: Terms](https://www.usabilitydynamics.com/product/wp-property-terms) Add-on which allows you to manage Taxonomies for your Properties! Just imagine that you are getting not just native WordPress terms, but you can use terms as posts. Every term of WP-Property's taxonomy has own Single page, content, thumbnails and everything else what is available for native WordPress Posts. It adds absolutely new level of managing your Real Estate site!
 
 Is the current functionality still not enough to cover all your needs? Learn more about the WP-Property [Add-ons and Themes](https://www.usabilitydynamics.com/products#category-wp-property).
 
