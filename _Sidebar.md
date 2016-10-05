@@ -35,5 +35,5 @@
 
 ###Troubleshooting 
 * [How to investigate any issue](How-to-investigate-issues-problems)
-* [Parse error: syntax error, unexpected T_STRING](WP-Property-Parse-error-syntax-error-unexpected-T_String)
+* [Parse error: syntax error, unexpected T_STRING](Parse-error:-syntax-error,-unexpected-T_STRING-in-WP-Property)
 
