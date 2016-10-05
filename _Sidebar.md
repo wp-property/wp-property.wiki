@@ -16,24 +16,24 @@
 ###FAQ
 * [Can I use WP-Property with my theme?](WP-Property-third-party-Theme)
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-search-in-WP-Property-plugin?)
-* [How to add,delete,attach images?](How-to-add-delete-attach-images-in-WP-Property-plugin?)
+* [How to add, delete, attach images?](How-to-add-delete-attach-images-in-WP-Property-plugin?)
 * [How to accessing WP Property with a non admin user role](Accessing-WP-Property-without-an-admin-user)
 * [What to do when getting the following error: No search results. None found.](WP-Property-Search:-No-search-results-None-found.)
 * [What to do when the following error occurs: No pagination on search results](No-pagination-on-WP-Property-search-results)
-* [When the Backend and/or Frontend performance is slow after activation?](Slow-Backend-Frontend-performance-when-WP-Property-is-activated.)
+* [When the Back-end and/or Front-end performance is slow after activation?](Slow-Back-end-Front-end-performance-when-WP-Property-is-activated.)
 * [Why did the content move to the left in third party themes?](Why-did-the-content-move-to-the-left-in-third-party/other-themes-in-WP-Property)
 * [How to style Oembed field on single property page?](Styling-Oembed-field-in-WP-Property-on-Single-property-page.)
 * [Why is the Google Map is not Showing?](Google-Map-not-showing-in-WP-Property)
 
 ###For Advanced Users/Developers
 * [General Customization](General-Customization-of-WP-Property)
-* [[Customizing Property Overview]]
-* [[How to override some functions?]]
-* [[Filters and Actions]]
-* [[Modules]]
-* [[Settings keys]]
+* [Customization of Property Overview Template](WP-Property-customization-customize-property-overview-template)
+* [How to override specific functionality?](Override-WP-Property-functionality)
+* [Filters and Actions](WP-Property-Filters-and-Actions)
+* [Modules](WP-Property-Modules)
+* [Settings keys](WP-Property-Settings-keys)
 
 ###Troubleshooting 
-* [[First steps to investigate any issue]]
-* [[Parse error: syntax error, unexpected T_STRING]]
+* [How to investigate any issue](How-to-investigate-issues-problems)
+* [Parse error: syntax error, unexpected T_STRING](WP-Property-Parse-error-syntax-error-unexpected-T_String)
 
