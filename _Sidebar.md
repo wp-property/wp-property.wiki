@@ -11,7 +11,7 @@
 * [Main Tab](Main-Tab-in-WP-Property-Settings)
 * [Display Tab](Display-Tab-in-WP-Property-Settings)
 * [Developer Tab](Developer-Tab-in-WP-Property-Settings)
-* [Help Tab](WP-Property-Settings-The-Help-Tab)
+* [Help Tab](The-Help-Tab-in-WP-Property-Settings)
 
 ###FAQ
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
