@@ -26,7 +26,7 @@
 * [How to style Oembed field on a Single Property Page in WP Property?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
 * [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
-###For Advanced Users/Developers
+###For Developers
 * [General Customization](General-Customization-of-WP-Property)
 * [Customization of "Property Overview" Template](WP-Property-customization-customize-property-overview-template)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
