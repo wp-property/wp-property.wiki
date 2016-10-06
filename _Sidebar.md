@@ -11,7 +11,7 @@
 * [Properties/Settings: The Display Tab](WP-Property-Settings:The-Display-Tab)
 * [Properties/Settings: The Developer Tab](WP-Property-Settings:-The-Developer-Tab)
 * [Properties/Settings: The Help Tab](WP-Property-Settings:-The-Help-Tab)
-* [Shortcode Cheatsheet](Shortcode-Cheatsheet-for-WP-Property)
+* [Shortcode Cheatsheet](Shortcodes-for-WP-Property)
 
 ###FAQ
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
