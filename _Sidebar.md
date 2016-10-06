@@ -6,7 +6,7 @@
 * [Installing](Installing-WP-Property)
 * [Translating](Translating-WP-Property)
 
-###Get Started
+###Geting Started
 * [Settings: Main Tab](WP-Property-Settings-Main-Tab)
 * [Settings: The Display Tab](WP-Property-Settings-The-Display-Tab)
 * [Settings: The Developer Tab](WP-Property-Settings-The-Developer-Tab)
