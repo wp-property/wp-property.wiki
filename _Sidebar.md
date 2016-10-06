@@ -5,13 +5,13 @@
 * [Home](Home)
 * [Installing](Installing-WP-Property)
 * [Translating](Translating-WP-Property)
-
-###Geting Started
-* [Settings: Main Tab](WP-Property-Settings:-Main-Tab)
-* [Settings: The Display Tab](WP Property-Settings-The-Display-Tab)
-* [Settings: The Developer Tab](WP-Property-Settings-The-Developer-Tab)
-* [Settings: The Help Tab](WP-Property-Settings-The-Help-Tab)
 * [Shortcode Cheatsheet](Shortcodes-for-WP-Property)
+
+###Settings
+* [Main Tab](Main-Tab-in-WP-Property-Settings)
+* [Display Tab](Display-Tab-in-WP-Property-Settings)
+* [Developer Tab](Developer-Tab-in-WP-Property-Settings)
+* [Help Tab](WP-Property-Settings-The-Help-Tab)
 
 ###FAQ
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
