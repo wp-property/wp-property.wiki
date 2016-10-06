@@ -24,7 +24,8 @@
 * [Slow Back-end and/or Front-end performance is slow after activation?](Slow-Backend-and-or-Frontend-performance-when-WP-Property-is-activated%3F)
 * [Why did the content move to the left in third party themes?](Why-does-the-content-move-to-the-side-in-WP-Property%3F)
 * [How to style Oembed field on a Single Property Page in WP Property?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
-* [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
+* [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F.md)
+* [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property?)
 
 ###For Developers
 * [General Customization](General-Customization-of-WP-Property)
