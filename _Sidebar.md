@@ -19,7 +19,7 @@
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-WP-Property-search%3F)
 * [How to add, delete, attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
 * [How to accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
-* [No Search Results in WP Property Search](No-Search-Results-in-WP-Property-Search)
+* [Why don't I see any search results?](No-Search-Results-in-WP-Property-Search)
 * [What to do when the following error occurs: No pagination on search results](No-pagination-on-WP-Property-search-results)
 * [Slow Back-end and/or Front-end performance is slow after activation?](Slow-Backend-and-or-Frontend-performance-when-WP-Property-is-activated%3F)
 * [Why did the content move to the left in third party themes?](Why-does-the-content-move-to-the-side-in-WP-Property%3F)
