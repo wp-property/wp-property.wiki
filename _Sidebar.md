@@ -8,7 +8,7 @@
 
 ###Geting Started
 * [Properties/Settings: Main Tab](WP-Property-Settings:-Main-Tab)
-* [Properties/Settings: The Display Tab](WP-Property-Settings:The-Display-Tab)
+* [Properties/Settings: The Display Tab](WP-Property-Settings:-The-Display-Tab)
 * [Properties/Settings: The Developer Tab](WP-Property-Settings:-The-Developer-Tab)
 * [Properties/Settings: The Help Tab](WP-Property-Settings:-The-Help-Tab)
 * [Shortcode Cheatsheet](Shortcodes-for-WP-Property)
