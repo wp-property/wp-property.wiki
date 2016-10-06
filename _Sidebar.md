@@ -35,4 +35,3 @@
 * [Settings keys](WP-Property-Settings-keys)
 
 ###Troubleshooting 
-* [Parse error: syntax error, unexpected T_STRING in WP Property](Parse-error:-syntax-error,-unexpected-T_STRING)
