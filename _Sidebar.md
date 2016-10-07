@@ -5,7 +5,7 @@
 * [Home](Home)
 * [Installing](Installing-WP-Property)
 * [Translating](Translating-WP-Property)
-* [Shortcode Cheatsheet](Shortcodes-for-WP-Property)
+* [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
 ###Settings
 * [Main Tab](Main-Tab-in-WP-Property-Settings)
