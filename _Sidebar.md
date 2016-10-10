@@ -27,7 +27,7 @@
 * [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
 ###For Developers
-* [General Customization](Customizing-Templates-in-WP-Property)
+* [Customizing Templates](Customizing-Templates-in-WP-Property)
 * [Customization of "Property Overview" Template](WP-Property-customization-customize-property-overview-template)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
 * [Filters and Actions](A-List-of-Filters-and-Actions-in-WP-Property)
