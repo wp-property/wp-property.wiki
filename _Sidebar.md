@@ -7,24 +7,26 @@
 * [Translating](Translating-WP-Property)
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 
+###Guides
+* [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
+* [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
+* [How to access WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
+* [How to style Oembed field on a Single Property Page?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
+
+
 ###Settings
 * [Main Tab](Main-Tab-in-WP-Property-Settings)
 * [Display Tab](Display-Tab-in-WP-Property-Settings)
 * [Developer Tab](Developer-Tab-in-WP-Property-Settings)
 * [Help Tab](The-Help-Tab-in-WP-Property-Settings)
-* [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
-* [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
-
 
 ###Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
-* [How to access WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Why don't I see any search results?](No-Search-Results-in-WP-Property-Search)
 * [Error-> No pagination on search results](No-pagination-on-WP-Property-search-results)
 * [Slow Back-end or Front-end after activation](Slow-Backend-or-Frontend-performance-when-WP-Property-is-activated)
 * [The content moves to the left in a third party theme](The-content-moves-to-the-side-in-WP-Property-while-using-a-third-party-theme)
-* [How to style Oembed field on a Single Property Page?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
 * [Google Map is not Showing](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
 ###For Developers
