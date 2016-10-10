@@ -33,5 +33,3 @@
 * [Filters and Actions](WP-Property-Filters-and-Actions)
 * [Composer Modules](Composer-Module-Development-for-WP-Property)
 * [Settings keys](WP-Property-Settings-keys)
-
-###Troubleshooting 
