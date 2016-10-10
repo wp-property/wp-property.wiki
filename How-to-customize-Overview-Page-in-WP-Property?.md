@@ -45,3 +45,4 @@ A number of default attributes are hard-coded into the template. Take a look at 
 To add your custom attributes, be sure to take note of the attribute slug, which you can find in the Developer tab on the WP-Property Settings page.
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2012/03/2012-03-15_1042.png)
+
