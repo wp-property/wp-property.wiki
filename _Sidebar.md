@@ -30,7 +30,6 @@
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
 * [How to customize Overview Page?](How-to-customize-Overview-Page-in-WP-Property%3F)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
-* [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property?)
 * [Filters and Actions](A-List-of-Filters-and-Actions-in-WP-Property)
 * [Composer Modules](Composer-Module-Development-for-WP-Property)
 * [Settings keys](WP-Property-Setting-Keys)
