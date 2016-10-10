@@ -13,18 +13,18 @@
 * [Developer Tab](Developer-Tab-in-WP-Property-Settings)
 * [Help Tab](The-Help-Tab-in-WP-Property-Settings)
 
-###FAQ
+###Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [How to add auto populated field to search?](How-to-add-auto-populated-field-to-WP-Property-search%3F)
 * [How to add, delete, attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
-* [How to accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
+* [How to access WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Why don't I see any search results?](No-Search-Results-in-WP-Property-Search)
-* [What to do when the following error occurs: No pagination on search results](No-pagination-on-WP-Property-search-results)
-* [Slow Back-end or Front-end performance is slow after activation?](Slow-Backend-or-Frontend-performance-when-WP-Property-is-activated)
-* [Why did the content move to the left in third party themes?](Why-does-the-content-move-to-the-side-in-WP-Property%3F)
-* [How to style Oembed field on a Single Property Page in WP Property?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
-* [Why is the Google Map not Showing?](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
+* [Error-> No pagination on search results](No-pagination-on-WP-Property-search-results)
+* [Slow Back-end or Front-end after activation](Slow-Backend-or-Frontend-performance-when-WP-Property-is-activated)
+* [The content moves to the left in a third party theme](The-content-moves-to-the-side-in-WP-Property-while-using-a-third-party-theme)
+* [How to style Oembed field on a Single Property Page?](How-to-style-Oembed-field-on-a-single-property-page-in-WP-Property%3F)
+* [Google Map is not Showing](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 
 ###For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
