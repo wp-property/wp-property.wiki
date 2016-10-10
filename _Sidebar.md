@@ -28,7 +28,7 @@
 
 ###For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
-* [Customization of "Property Overview" Template](WP-Property-customization-customize-property-overview-template)
+* [Customization of "Property Overview" Template](How-to-customize-Overview-Page-in-WP-Property%3F)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
 * [Filters and Actions](A-List-of-Filters-and-Actions-in-WP-Property)
 * [Composer Modules](Composer-Module-Development-for-WP-Property)
