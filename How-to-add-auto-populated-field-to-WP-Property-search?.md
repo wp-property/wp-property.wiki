@@ -1,6 +1,6 @@
 Getting Started:
 
-1. Create required attributes in Properties/Settings/Developer tab.
+1. Create required attributes in Properties/Settings/Developer tab. In this case I will be using Geolocated attributes (cities, sates,countries), however for auto population you can use any attribute you can think of.
 
 2. Make sure that you see the Google Validator warning, this means that the field/attribute is geocoded ([Follow the link for more information about geolocation](https://developers.google.com/maps/documentation/geocoding/intro)). Attributes like City, Zip Code, State are related to location and are used by Google Validator which will be filled in automatically into your properties.
 
@@ -12,12 +12,16 @@ Getting Started:
 
 ![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/prop_search_.png)
 
-5. Once you have selected your attributes and data to be displayed, go to the Appearance/Widgets and in the Widget window drag and drop the "Property Search" widget to the wanted area and tick off all the attributes you want to be displayed in the Property/Advanced Search on the front end.
+Property Search Widget Set-up:
 
-6. As you can see, you can name your Search Form, for example "Advanced Search". Use your imagination!
+1. Once you have selected your attributes and data to be displayed, go to the Appearance/Widgets and in the Widget window drag and drop the "Property Search" widget to the wanted area (Page, Footer or Property Type) and name your Property Search, for example Advanced Search.
 
-7. If you need to search within specific Property Types, you can do so in this section. 
+2. Now you can pick what property types will be searchable by checking off the boxes. 
 
-8. You can group your attributes, sort them, use pagination, choose how many items will be displayed on one page and do a strict Search (This will allow you to narrow down your search to specific attributes). 
+3. In this window, you can pick all the Attributes you want to be in the Search box.
 
-![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/sidebar.png)
+4. You can Sort your attributes as you see I have Address as Ascending. 
+
+5. By clicking on the "Toggle Advanced Options", you can pick to have pagination or a strict search for your Property Search. 
+
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2016/10/adv-search.png)
