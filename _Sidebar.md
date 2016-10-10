@@ -12,12 +12,13 @@
 * [Display Tab](Display-Tab-in-WP-Property-Settings)
 * [Developer Tab](Developer-Tab-in-WP-Property-Settings)
 * [Help Tab](The-Help-Tab-in-WP-Property-Settings)
+* [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
+* [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
+
 
 ###Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
-* [How to add auto populated field to search?](How-to-add-auto-populated-field-to-WP-Property-search%3F)
-* [How to add, delete, attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
 * [How to access WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Why don't I see any search results?](No-Search-Results-in-WP-Property-Search)
 * [Error-> No pagination on search results](No-pagination-on-WP-Property-search-results)
