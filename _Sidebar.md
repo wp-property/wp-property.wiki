@@ -6,7 +6,7 @@
 * [Installing](Installing-WP-Property)
 * [Translating](Translating-WP-Property)
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
-* [[Installing WP Property Add ons]]
+* [Installing Add ons](Installing-WP-Property-Add-ons)
 
 ###Guides
 * [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
