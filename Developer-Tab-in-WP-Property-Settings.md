@@ -36,7 +36,7 @@ Search input field helps you set attribute visualization in property search widg
 
 [![rangedropdown](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/68f1d880-rangedropdown.png)
 
-*   Advanced Range Dropdown (Only for numeric attributes)
+*   Advanced Range Dropdown (Only for numeric attributes. Provide list of values separated by comma.)
 
 [![advancedrange](https://storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)](//storage.googleapis.com/media.usabilitydynamics.com/2012/02/48e81905-advancedrange.png)
 
