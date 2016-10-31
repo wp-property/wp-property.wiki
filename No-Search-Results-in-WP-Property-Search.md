@@ -1,4 +1,4 @@
-If faced with the `No search results. None found` message, consider the following:
+If faced with the **No search results. None found** message, consider the following:
 
 Be sure that you are using Data Entry numeric or currency for your numeric search fields:
 ![](https://usabilitydynamics.uservoice.com/assets/89443653/currency%20setting.png)
