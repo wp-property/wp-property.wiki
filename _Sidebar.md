@@ -13,6 +13,7 @@
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [Accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Styling Oembed field on a Single Property Page](Styling-Oembed-field-on-a-Single-Property-Page-in-WP-Property)
+* [Examples of WP-Property Types](WP-Property-Types-(examples)-in-WP-Property)
 
 
 ###Settings
@@ -29,6 +30,7 @@
 * [Slow Back-end or Front-end after activation](Slow-Backend-or-Frontend-performance-when-WP-Property-is-activated)
 * [The content moves to the left in a third party theme](The-content-moves-to-the-side-in-WP-Property-while-using-a-third-party-theme)
 * [Google Map is not Showing](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
+* [No Search Results](No-Search-Results-in-WP-Property-Search-in-WP-Property)
 
 ###For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
