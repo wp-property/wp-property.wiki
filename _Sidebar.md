@@ -31,6 +31,7 @@
 * [The content moves to the left in a third party theme](The-content-moves-to-the-side-in-WP-Property-while-using-a-third-party-theme)
 * [Google Map is not Showing](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 * [No Search Results](No-Search-Results-in-WP-Property-Search-in-WP-Property)
+* [Parse error: syntax error, unexpected T_STRING](Parse-error:-syntax-error,-unexpected-T_STRING-in-WP-Property)
 
 ###For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
