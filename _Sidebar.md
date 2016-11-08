@@ -9,6 +9,7 @@
 * [Installing Add ons](Installing-WP-Property-Add-ons)
 
 ###Guides
+* [How to add, delete or attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
 * [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [Accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
