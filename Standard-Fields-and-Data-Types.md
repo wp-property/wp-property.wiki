@@ -4,7 +4,8 @@ This is a draft document for developers. It applied to new standard fields and v
 - `field` - Regular field, stored in post meta. 
 - `taxonomy` - A common taxonomy. These are limited to our standard/system fields.
 - `taxonomy-meta` - Adds data as term meta. For example, `wpp_schools` taxonomy has `wpp_schools_address` `taxonomy-meta`, which means addresses are stored in term meta.
-- `categorical-term` - A term within the `wpp_categorical` system taxonomy. The purpose is to avoid creating countless taxonomies but to organize as many categorical fields as possible under one taxonomy. (This may be used to add nested terms to other taxonomies, such as `wpp_location`).
+- `categorical-term` - A term within the `wpp_categorical` system taxonomy. The purpose is to avoid creating countless taxonomies but to organize as many categorical fields as possible under one taxonomy. 
+- `location-term` - Similar to `categorical-term` but applies only to `wpp_location` fields. Nested location terms created automatically on address changes.
 
 ### Kind
 
