@@ -9,7 +9,7 @@ This is a draft document for developers. It applied to new standard fields and v
 ### Kind
 
 - `system` - Fields needed for system to operate. Usually can not be edited directly.
-- `standard - Fields recognized by system, often have pre-defined values.
+- `standard` - Fields recognized by system, often have pre-defined values.
 - `common` - Other fields that should be used before adding new fields.
 ### Input Field Types
 
