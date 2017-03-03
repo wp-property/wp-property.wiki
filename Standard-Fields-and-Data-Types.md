@@ -14,8 +14,10 @@ This is a draft document for developers. It applied to new standard fields and v
 ### Input Field Types
 
 - `protected` - Unable to change in UI. 
-- `currency` - 
-- `text` - 
+- `currency` - Currency, similar to numeric.
+- `timestamp` - All date and time entries.
+- `number` - Data must be numeric.
+- `text` - All other text.
 
 ### API Endpoints
 The standard data is available at the following API endpoints:
