@@ -6,6 +6,7 @@ This is a draft document for developers. It applied to new standard fields and v
 - `taxonomy-meta` - Adds data as term meta. For example, `wpp_schools` taxonomy has `wpp_schools_address` `taxonomy-meta`, which means addresses are stored in term meta. These fields are stored in WordPress under the `wpp_term_meta_fields` field for each taxonomy.
 - `categorical-term` - A term within the `wpp_categorical` system taxonomy. The purpose is to avoid creating countless taxonomies but to organize as many categorical fields as possible under one taxonomy. 
 - `location-term` - Similar to `categorical-term` but applies only to `wpp_location` fields. Nested location terms created automatically on address changes.
+- `taxonomy-type` - Specifies a field that belongs to a parent taxonomy but has a specific `_type`. 
 
 ### Kind
 
