@@ -8,6 +8,12 @@
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 * [Installing Add ons](Installing-WP-Property-Add-ons)
 
+###Settings
+* [Main Tab](Main-Tab-in-WP-Property-Settings)
+* [Display Tab](Display-Tab-in-WP-Property-Settings)
+* [Developer Tab](Developer-Tab-in-WP-Property-Settings)
+* [Help Tab](The-Help-Tab-in-WP-Property-Settings)
+
 ###Guides
 * [How to add, delete or attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
 * [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
@@ -15,13 +21,6 @@
 * [Accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Styling Oembed field on a Single Property Page](Styling-Oembed-field-on-a-Single-Property-Page-in-WP-Property)
 * [Examples of WP-Property Types](WP-Property-Types-(examples)-in-WP-Property)
-
-
-###Settings
-* [Main Tab](Main-Tab-in-WP-Property-Settings)
-* [Display Tab](Display-Tab-in-WP-Property-Settings)
-* [Developer Tab](Developer-Tab-in-WP-Property-Settings)
-* [Help Tab](The-Help-Tab-in-WP-Property-Settings)
 
 ###Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
