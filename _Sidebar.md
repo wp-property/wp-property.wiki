@@ -1,20 +1,20 @@
 [[[https://storage.googleapis.com/media.usabilitydynamics.com/2014/11/2c6fc7ac-wpproperty-plugin-icon-300x300.png|alt="WP-Property"|height=210px|width=210px]]](https://www.usabilitydynamics.com/product/wp-property)
 
 
-###Intro
+### Intro
 * [Home](Home)
 * [Installing](Installing-WP-Property)
 * [Translating](Translating-WP-Property)
 * [Shortcode Cheatsheet](WP-Property-Shortcode-Cheatsheet)
 * [Installing Add ons](Installing-WP-Property-Add-ons)
 
-###Settings
+### Settings
 * [Main Tab](Main-Tab-in-WP-Property-Settings)
 * [Display Tab](Display-Tab-in-WP-Property-Settings)
 * [Developer Tab](Developer-Tab-in-WP-Property-Settings)
 * [Help Tab](The-Help-Tab-in-WP-Property-Settings)
 
-###Guides
+### Guides
 * [How to add, delete or attach images?](How-to-add,-delete-or-attach-images-in-WP-Property%3F)
 * [Adding auto populated field to search](How-to-add-auto-populated-field-to-WP-Property-search)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
@@ -22,7 +22,7 @@
 * [Styling Oembed field on a Single Property Page](Styling-Oembed-field-on-a-Single-Property-Page-in-WP-Property)
 * [Examples of WP-Property Types](WP-Property-Types-(examples)-in-WP-Property)
 
-###Common Issues
+### Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [Why don't I see any search results?](No-Search-Results-in-WP-Property-Search)
@@ -34,7 +34,7 @@
 * [Parse error-syntax error unexpected T_STRING](Parse-error-syntax-error-unexpected-T_STRING)
 * [Issues with Polylang plug-in] (Polylang-Commom-Issues)
 
-###For Developers
+### For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
 * [How to customize Overview Page?](How-to-customize-Overview-Page-in-WP-Property%3F)
 * [How to override specific functionality?](How-to-override-specific-functionality-in-WP-Property%3F)
