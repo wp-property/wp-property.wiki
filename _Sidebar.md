@@ -20,7 +20,6 @@
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
 * [Accessing WP Property with a non admin user role](Accessing-WP-Property-with-a-non-admin-user-role)
 * [Styling Oembed field on a Single Property Page](Styling-Oembed-field-on-a-Single-Property-Page-in-WP-Property)
-* [Examples of WP-Property Types](WP-Property-Types-(examples)-in-WP-Property)
 
 ### Common Issues
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
