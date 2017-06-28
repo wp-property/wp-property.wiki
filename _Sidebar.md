@@ -31,7 +31,7 @@
 * [Google Map is not Showing](Why-is-the-Google-Map-not-displayed-in-WP-Property%3F)
 * [No Search Results](No-Search-Results-in-WP-Property-Search)
 * [Parse error-syntax error unexpected T_STRING](Parse-error-syntax-error-unexpected-T_STRING)
-* [Issues with Polylang plug-in] (Issues-With-Polylang-plug-in)
+* [Issues with Polylang plug-in](Issues-With-Polylang-plug-in)
 
 ### For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
