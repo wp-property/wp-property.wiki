@@ -1,7 +1,7 @@
 # How to add images:
 
 1) Click "Add Media" button on editing single property
-![](https://sandbox-uds-io-avalon-demo.c.rabbitci.com/wp-content/uploads/2017/06/2017-06-27_1816_001.png)
+![](https://storage.googleapis.com/media.usabilitydynamics.com/2017/06/2017-06-28_1245.png)
 
 2) Upload **new** images to the property.
 **_Note!_** Images from the media library or images which assigned to another property can't be assigned to the property you are working with. 
