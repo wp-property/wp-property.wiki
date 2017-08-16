@@ -18,4 +18,4 @@ wp option delete wp-propertywalkscore:instance
 wp option delete wp-propertyagents:instance
 ```
 
-If you do not have `wp-cli` available, make changes directly to the database. As usual, be sure to make a backup first.
+If you do not have `wp-cli` available, make changes directly to the database. As usual, be sure to make a backup first. Do a search for all options that have the annex `:instance` and seem to resemble a product of ours that you are using - and remove them.
