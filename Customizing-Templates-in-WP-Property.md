@@ -21,7 +21,7 @@ If you want to add some additional attribute to the property short description i
 
 Bedrooms:` <?php echo $property['bedrooms']; ?>`
 
-where bedrooms is the slug of your attribute.
+...where bedrooms is the slug of your attribute.
 
 To add term to the property short description in overview, you can use following code
 
@@ -33,4 +33,4 @@ To add term to the property short description in overview, you can use following
 				  `}`
 				   `?>`
 
-where a test is the slug of your term.
+...where a test is the slug of your term.
