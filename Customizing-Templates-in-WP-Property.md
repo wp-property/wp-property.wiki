@@ -25,12 +25,20 @@ Bedrooms:` <?php echo $property['bedrooms']; ?>`
 
 To add term to the property short description in overview, you can use following code
 
-`<?php $terms = get_the_terms($property['ID'], 'test');`
-				  `if(!empty($terms)){`
-					`foreach($terms as $value){`
-					  `echo $value->name;`
-					`}  `
-				  `}`
-				   `?>`
+```
+<?php 
+
+$terms = get_the_terms($property['ID'], 'test');
+
+if(!empty($terms)) {
+
+  foreach($terms as $value){
+    echo $value->name;
+  }
+
+}
+
+?>
+```
 
 ...where a test is the slug of your term.
