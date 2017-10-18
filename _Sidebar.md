@@ -41,5 +41,3 @@
 * [Filters and Actions](A-List-of-Filters-and-Actions-in-WP-Property)
 * [Composer Modules](Composer-Module-Development-for-WP-Property)
 * [Settings keys](WP-Property-Setting-Keys)
-
-
