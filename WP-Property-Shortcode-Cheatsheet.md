@@ -9,7 +9,7 @@ Attributes describe specific characteristics of your properties, such as price, 
 
 * * *
 
-Property Overview shortcode is used to display a list of all properties ([Example](http://www.har.com/search/dosearch?for_sale=1&quicksearch=houston)).  In it's most basic form, it will return all the published properties on your site:
+Property Overview shortcode is used to display a list of all properties.  In it's most basic form, it will return all the published properties on your site:
 
 `[property_overview]`
 
@@ -74,7 +74,7 @@ Alternatively, the property gallery can also be called as a template from [prope
 `[property_overview template=property_gallery featured=true]`
 
 
-If you use ‘property_gallery’ as a template, you can pass new options to into the shortcode to configure the template. See [Property Gallery shortcode](https://github.com/wp-property/wp-property-slideshow/wiki) for a full list of options.
+If you use ‘property_gallery’ as a template, you can pass new options to into the shortcode to configure the template. See [Property Gallery shortcode](https://github.com/wp-property/wp-property-slideshow/wiki/Property-Gallery) for a full list of options.
 
 | Shortcode | Type | Default | Description |
 | --- | --- | --- | --- |
