@@ -22,6 +22,7 @@
 * [Styling Oembed field on a Single Property Page](Styling-Oembed-field-on-a-Single-Property-Page-in-WP-Property)
 
 ### Common Issues
+* [Licence Key not activating](Licence-Key-not-activating)
 * [Could not do a request to UsabilityDynamics.com while activating add on](Could-not-do-a-request-to-UsabilityDynamics.com-while-activating-add-on)
 * [How to investigate any issue?](How-to-investigate-any-issue-in-WP-Property%3F)
 * [Will WP-Property work with any theme?](Will-WP-Property-work-with-any-theme%3F)
