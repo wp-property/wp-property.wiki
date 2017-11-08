@@ -12,3 +12,5 @@ Put this code somewhere in the beginning, before the code that includes wp-setti
 
 That should fix the issue by making the requests NOT use https.
 
+
+
