@@ -38,7 +38,7 @@ For quick reference, the [learn more about WordPress shortcodes here](https://gi
 *   Flexible Extendable Filter on properties overview page.
 *   Any amount of custom attributes (fields) and property types.
 *   Different attributes' fields inputs are available, e.g. Text Editor, Dropdown Selection, Single Checkbox, Multi-checkbox, Radio, Number, Currency, Oembed, File and Image Upload, URL, Date and Color Pickers, etc.
-*   Free and Paid [Add-ons and Themes](//www.usabilitydynamics.com/products#category-wp-property) available.
+*   Free [Add-ons and Themes](//www.usabilitydynamics.com/products#category-wp-property) available.
 *   Customizable widgets: Featured Properties, Property Search, Property Gallery, and Child Properties.
 *   Property types follow a hierarchical format, having the ability of inheriting settings - i.e. buildings (or communities) will automatically calculate the price range of all floor-plans below them.
 *   Flexible Search.
