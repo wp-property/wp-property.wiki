@@ -1,4 +1,4 @@
-After you purchased the product, visit your [UD Account](https://usabilitydynamics.com/account/). You will find download links for purchased products. Download them to your computer and Upload as new plugin on your site. See screenshots below.
+After you download the add-on, visit your [UD Account](https://usabilitydynamics.com/account/). You will find download links for purchased products. Download them to your computer and Upload as new plugin on your site. See screenshots below.
 
 
 [![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/10/4ec21a83-downloads2.png)](//storage.googleapis.com/media.usabilitydynamics.com/2014/10/4ec21a83-downloads2.png)
