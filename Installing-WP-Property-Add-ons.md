@@ -22,7 +22,7 @@ That means that you need to activate license key or you won't get updates and yo
 
 ### Adding License Keys
 
-On the Licenses admin screen, you should see all your installed products, with an option to add your license key for purchased product.
+On the Licenses admin screen, you should see all your installed products, with an option to add your license key for product.
 
 
 [![](https://storage.googleapis.com/media.usabilitydynamics.com/2014/10/8b31b7c7-adding-license.png)](https://storage.googleapis.com/media.usabilitydynamics.com/2014/10/8b31b7c7-adding-license.png)
@@ -50,17 +50,12 @@ When updating plugins and themes, your files **will be overwritten**. We recomme
 
 ### Terms of use 
 
-Products do not have the limit of usage. License gives you ability to update add-on or theme** within one year after purchase.** You will still have ability to use product after one year expired, but updates won’t be available any more. To receive updates after one year expired you will need to repurchase product. (We are providing discounts for renewal the licenses )
+Products do not have the limit of usage. License gives you the ability to update add-on or theme** within one year after download.** You will still have the ability to use a product after one year expired, but updates won’t be available anymore. To receive updates after one year expired you will need to redownload the product. 
 
-For users who upgraded products from old version updates will be available till  3 August 2016. 
-
-Old licenses management will be available for old versions of plugins or themes.
-
-**Please note** that if you deactivate your license after expired period, you won’t have ability to activate it again.
 
 ### Customization
 
-Please also note that we do not support our products if the code was customized directly. After update **you will lose your plugin customization**. If you need to customize some template in our plugin,</span> you will need to copy  template to the root theme folder and only there customize it.
+Please also note that we do not support our products if the code was customized directly. After update **you will lose your plugin customization**. If you need to customize some template in our plugin,</span> you will need to copy the template to the root theme/child theme folder and only there customize it.
 
 ### Moving licenses
 
