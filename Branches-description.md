@@ -8,7 +8,7 @@
 
 **develop-advanced-supermap** - Max, can we delete that? I see all commits in V2 and latest.
 
-**develop-formatting** - Max, can you check 2 commits which were done in that branch and merge if needed or explain what that branch about
+**develop-formatting** - Max, can you check 2 commits which were done in that branch and merge if needed or explain what that branch about and should we keep it?
 
 **v1.0** - old default branch when wp-property had premium features, not add-ons
 
