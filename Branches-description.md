@@ -1,4 +1,6 @@
-**v2.0**  - default branch, where from we do releases
+**v2.3** - default branch, where from we do releases
+
+**v2.0**  - legacy default branch, where from we do releases, before WP-Property 2.3.0
 
 **hotfix** - branch, where we commit small bug fixes, while the latest branch issue is not resolved
 
