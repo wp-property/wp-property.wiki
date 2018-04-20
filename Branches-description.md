@@ -2,8 +2,6 @@
 
 **v2.0**  - legacy default branch, where from we do releases, before WP-Property 2.3.0
 
-**hotfix** - branch, where we commit small bug fixes, while the latest branch issue is not resolved
-
 **latest** - branch, where we work and test everything before to push to v2.3 This branch has a connection to pre-release updates option within plugin settings. 
 
 **develop-andy** - branch, which was created from latest and where Andy tested some stuff about caching, wasn't finished and wasn't tested
