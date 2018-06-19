@@ -34,6 +34,7 @@
 * [No Search Results](No-Search-Results-in-WP-Property-Search)
 * [Parse error-syntax error unexpected T_STRING](Parse-error-syntax-error-unexpected-T_STRING)
 * [Issues with Polylang plug-in](Issues-With-Polylang-plug-in)
+* [WPML compatibility and Polylang plugin](WPML-compatibility-and-Polylang-plugin)
 
 ### For Developers
 * [Customizing Templates](Customizing-Templates-in-WP-Property)
